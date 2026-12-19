@@ -9,6 +9,17 @@ export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 
 // 地図側 UI CSS（map-engine Issue #49）: テーマ「鋼と合板とプラスチック」の配色は ui.css が持つ。
 export const UI_CSS = 'ui.css';
 export const LINEAGE_TYPES = ['系譜', '師弟', '確立', '可能にした']; // 系譜の道でたどる辺の種別
+export const CROSS_MAP_LINKS = {
+  'LE_CORBUSIER': { map: 'art-architecture-map', node: 'LE_CORBUSIER' },
+  'PIERRE_JEANNERET': { map: 'art-architecture-map', node: 'PIERRE_JEANNERET' },
+  'WALTER_GROPIUS': { map: 'art-architecture-map', node: 'WALTER_GROPIUS' },
+  'MIES_VAN_DER_ROHE': { map: 'art-architecture-map', node: 'MIES_VAN_DER_ROHE' },
+  'ALVAR_AALTO': { map: 'art-architecture-map', node: 'ALVAR_AALTO' },
+  'BAUHAUS_STYLE': { map: 'art-architecture-map', node: 'BAUHAUS_STYLE' },
+};
+export const CROSS_MAP_NAMES = {
+  'art-architecture-map': { ja: '様式と人の関連地図', en: 'Map of Styles and People' },
+};
 export const EDGE_DEFAULT = '系譜';
 export const EDGE_DIMMED = '帰属';
 
