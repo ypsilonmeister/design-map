@@ -1,8 +1,9 @@
 // デザインと人の関連地図の設定: 色・線種・文案・ラベルはここに寄せ、描画エンジンは engine/ (map-engine) が持つ。
 export const PLAY_STEP = 2; // 1883〜1955年、約70年の幅に合わせた歩幅
 
-// 背景の質感: 仮置き（思想と哲学マップの bg_texture.png を流用中。デザイン地図専用の
-// 「鋼と合板とプラスチック」テクスチャは未制作。経緯は RECONCILIATION.md §1）。
+// 背景の質感: デザイン地図専用テクスチャ（tools/gen_bg_texture.py で生成。
+// テーマ「鋼と合板とプラスチック」: 鋼のブラッシュドライン＋合板の木目＋分野色の点。
+// 経緯は RECONCILIATION.md §2）。
 export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 256 };
 
 // 地図側 UI CSS（map-engine Issue #49）: テーマ「鋼と合板とプラスチック」の配色は ui.css が持つ。

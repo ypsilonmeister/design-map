@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>OGP Generator — デザインと人の関連地図</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; background: #0a0d16; }
+  canvas { display: block; width: 1200px; height: 630px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1200" height="630"></canvas>
+<script type="module">
+// デザイン地図専用の OG 画像生成ページ。実データ（../data.json）を決定的レイアウトで
+// 2D 描画する。レイアウトは種固定の擬似乱数 + 力学緩和で毎回同じ結果になる。
+// 撮影: ローカル HTTP サーバ越しに headless Chromium で 1200x630 をスクリーンショット。
+const W = 1200, H = 630;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+function makeRng(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a |= 0;
+    a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+const rng = makeRng(20261219);
+
+const data = await (await fetch('../data.json')).json();
+const palette = data.palette ?? { groups: {}, edges: {} };
+await document.fonts.ready;
+
+const byId = new Map(data.nodes.map(n => [n.id, n]));
+const degree = new Map(data.nodes.map(n => [n.id, 0]));
+for (const e of data.edges) {
+  degree.set(e.s, degree.get(e.s) + 1);
+  degree.set(e.t, degree.get(e.t) + 1);
+}
+
+// 分野ごとのアンカー（右側の星座領域）
+const groupAnchors = {
+  '家具': { x: 905, y: 330 },
+  'プロダクト': { x: 665, y: 165 },
+  'グラフィック': { x: 1060, y: 150 },
+};
+const pos = new Map(), vel = new Map();
+for (const n of data.nodes) {
+  const anc = groupAnchors[n.group] ?? { x: 880, y: 315 };
+  const ang = rng() * Math.PI * 2;
+  const rad = 30 + rng() * 185;
+  pos.set(n.id, { x: anc.x + Math.cos(ang) * rad * 1.15, y: anc.y + Math.sin(ang) * rad * 0.9 });
+  vel.set(n.id, { x: 0, y: 0 });
+}
+const nodes = data.nodes;
+for (let iter = 0; iter < 340; iter++) {
+  const f = new Map(nodes.map(n => [n.id, { x: 0, y: 0 }]));
+  for (let i = 0; i < nodes.length; i++) {
+    const a = nodes[i], pa = pos.get(a.id), fa = f.get(a.id);
+    for (let j = i + 1; j < nodes.length; j++) {
+      const b = nodes[j], pb = pos.get(b.id), fb = f.get(b.id);
+      const dx = pa.x - pb.x, dy = pa.y - pb.y;
+      const d2 = dx * dx + dy * dy;
+      if (d2 > 220 * 220 || d2 < 1e-4) continue;
+      const d = Math.sqrt(d2);
+      const rep = 1800 / Math.max(d2, 180);
+      fa.x += (dx / d) * rep; fa.y += (dy / d) * rep;
+      fb.x -= (dx / d) * rep; fb.y -= (dy / d) * rep;
+    }
+  }
+  for (const e of data.edges) {
+    const pa = pos.get(e.s), pb = pos.get(e.t);
+    const dx = pb.x - pa.x, dy = pb.y - pa.y;
+    const d = Math.max(Math.hypot(dx, dy), 1);
+    const k = 0.018 * (d - 52);
+    f.get(e.s).x += (dx / d) * k; f.get(e.s).y += (dy / d) * k;
+    f.get(e.t).x -= (dx / d) * k; f.get(e.t).y -= (dy / d) * k;
+  }
+  for (const n of nodes) {
+    const p = pos.get(n.id), v = vel.get(n.id), fn = f.get(n.id);
+    const anc = groupAnchors[n.group] ?? { x: 880, y: 315 };
+    fn.x += (anc.x - p.x) * 0.016;
+    fn.y += (anc.y - p.y) * 0.016;
+    if (p.x < 575) fn.x += (575 - p.x) * 0.12;
+    if (p.x > 1135) fn.x -= (p.x - 1135) * 0.12;
+    if (p.y < 72) fn.y += (72 - p.y) * 0.12;
+    if (p.y > 558) fn.y -= (p.y - 558) * 0.12;
+    v.x = (v.x + fn.x) * 0.72;
+    v.y = (v.y + fn.y) * 0.72;
+    p.x = Math.min(Math.max(p.x + v.x, 540), 1165);
+    p.y = Math.min(Math.max(p.y + v.y, 44), 586);
+  }
+}
+
+// ---- 背景: 暗いグラデーション + 自地図の背景テクスチャを薄く ----
+const bg = ctx.createLinearGradient(0, 0, W, H);
+bg.addColorStop(0, '#0a0d16');
+bg.addColorStop(0.55, '#0d1120');
+bg.addColorStop(1, '#090b13');
+ctx.fillStyle = bg;
+ctx.fillRect(0, 0, W, H);
+try {
+  const tex = await new Promise((res, rej) => {
+    const im = new Image();
+    im.onload = () => res(im);
+    im.onerror = rej;
+    im.src = '../bg_texture.png';
+  });
+  ctx.save();
+  ctx.globalAlpha = 0.16;
+  const pat = ctx.createPattern(tex, 'repeat');
+  ctx.fillStyle = pat;
+  ctx.fillRect(0, 0, W, H);
+  ctx.restore();
+} catch { /* テクスチャが無くても OG は成立させる */ }
+
+const glow = ctx.createRadialGradient(880, 320, 20, 880, 320, 430);
+glow.addColorStop(0, 'rgba(233, 161, 59, 0.10)');
+glow.addColorStop(0.6, 'rgba(159, 180, 199, 0.05)');
+glow.addColorStop(1, 'rgba(10, 13, 22, 0)');
+ctx.fillStyle = glow;
+ctx.fillRect(0, 0, W, H);
+
+// ---- エッジ ----
+for (const e of data.edges) {
+  const pa = pos.get(e.s), pb = pos.get(e.t);
+  ctx.save();
+  ctx.strokeStyle = palette.edges[e.type] ?? '#8fb8dd';
+  ctx.globalAlpha = 0.30;
+  ctx.lineWidth = 1.15;
+  if (e.type === '帰属' || e.type === '可能にした') ctx.setLineDash([6, 4]);
+  ctx.beginPath();
+  ctx.moveTo(pa.x, pa.y);
+  ctx.lineTo(pb.x, pb.y);
+  ctx.stroke();
+  ctx.restore();
+}
+
+// ---- ノード ----
+const FONT = '"Noto Sans CJK JP", "Noto Sans JP", sans-serif';
+const strip = name => name.replace(/（[^）]*）\s*$/, '');
+for (const n of nodes) {
+  const p = pos.get(n.id);
+  const deg = degree.get(n.id) ?? 0;
+  const r = 2.6 + Math.sqrt(deg) * 1.5;
+  const col = palette.groups[n.group] ?? '#ffffff';
+  if (deg >= 5) {
+    const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, r * 4.2);
+    g.addColorStop(0, col + '55');
+    g.addColorStop(1, col + '00');
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r * 4.2, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.save();
+  ctx.globalAlpha = 0.9;
+  ctx.fillStyle = col;
+  ctx.beginPath();
+  ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+}
+
+// ---- ラベル: 次数の高いノード + 地図の顔になる人物 ----
+const LABEL_DY = { LE_CORBUSIER: 27, LC4: -9, LC2: 9 }; // 近接ノード同士のラベル衝突回避
+for (const n of nodes) {
+  const deg = degree.get(n.id) ?? 0;
+  if (!(deg >= 4 || n.id === 'LE_CORBUSIER' || n.id === 'ALVAR_AALTO')) continue;
+  const p = pos.get(n.id);
+  const col = palette.groups[n.group] ?? '#ffffff';
+  const label = strip(n.name);
+  ctx.save();
+  ctx.font = `700 17px ${FONT}`;
+  ctx.textBaseline = 'middle';
+  const w = ctx.measureText(label).width;
+  const flip = p.x + 14 + w + 14 > 1180; // 右端に寄るノードは左側にラベルを出す
+  const tx = flip ? p.x - 14 - w : p.x + 14;
+  const ty = p.y - 2 + (LABEL_DY[n.id] ?? 0);
+  ctx.textAlign = 'left';
+  ctx.fillStyle = 'rgba(10, 13, 22, 0.85)';
+  ctx.strokeStyle = col + '88';
+  ctx.lineWidth = 1.1;
+  ctx.beginPath();
+  ctx.roundRect(tx - 7, ty - 13, w + 14, 26, 7);
+  ctx.fill();
+  ctx.stroke();
+  ctx.fillStyle = '#f4f6fc';
+  ctx.fillText(label, tx, ty + 1);
+  ctx.restore();
+}
+
+// ---- 左側テキストのフェードと文言 ----
+const leftFade = ctx.createLinearGradient(0, 0, 600, 0);
+leftFade.addColorStop(0, 'rgba(10, 13, 22, 0.97)');
+leftFade.addColorStop(0.72, 'rgba(10, 13, 22, 0.85)');
+leftFade.addColorStop(1, 'rgba(10, 13, 22, 0)');
+ctx.fillStyle = leftFade;
+ctx.fillRect(0, 0, 600, H);
+
+ctx.save();
+const leftX = 64;
+ctx.textBaseline = 'alphabetic';
+ctx.font = `700 17px ${FONT}`;
+ctx.fillStyle = '#9fb4c7';
+ctx.fillText('3D INTERACTIVE MAP', leftX, 138);
+
+const titleGrad = ctx.createLinearGradient(leftX, 175, leftX + 470, 300);
+titleGrad.addColorStop(0, '#f2c078');
+titleGrad.addColorStop(0.55, '#f4f6fc');
+titleGrad.addColorStop(1, '#9fb4c7');
+ctx.fillStyle = titleGrad;
+ctx.font = `900 57px ${FONT}`;
+ctx.fillText('デザインと人の', leftX, 224);
+ctx.fillText('関連地図', leftX, 298);
+
+ctx.fillStyle = '#e9a13b';
+ctx.font = `700 24px ${FONT}`;
+ctx.fillText('鋼と合板とプラスチック', leftX, 356);
+
+ctx.fillStyle = '#e8edf9';
+ctx.font = `700 23px ${FONT}`;
+ctx.fillText('人は師弟で、作品は様式でつながる。', leftX, 404);
+ctx.fillText('量産と標準化が、椅子の形を変えていく。', leftX, 440);
+
+ctx.fillStyle = '#aeb8d4';
+ctx.font = `600 17px ${FONT}`;
+ctx.fillText(`家具・プロダクト・グラフィック ― ${data.nodes.length}ノード／${data.edges.length}エッジ`, leftX, 492);
+
+ctx.fillStyle = '#8b96b8';
+ctx.font = `500 16px ${FONT}`;
+ctx.fillText('ypsilonmeister.github.io/design-map', leftX, 558);
+ctx.restore();
+
+document.body.dataset.ready = 'true';
+</script>
+</body>
+</html>
