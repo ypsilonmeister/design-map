@@ -31,3 +31,52 @@ LCW_CHAIR,INTERNATIONAL_STYLE,帰属,戦後の成形合板家具として、国�
 CHANDIGARH_CHAIR,INTERNATIONAL_STYLE,帰属,近代建築と一体に設計された量産の木製家具として、国際様式の流れに置かれる,,1955,推定,"As quantity-made wooden furniture designed as one with modern architecture, it stands in the International Style current"
 BAUHAUS_STYLE,INTERNATIONAL_STYLE,系譜,バウハウスの機能主義は、1932年に名付けられた国際様式の主要な源流の一つと位置づけられる,,1932,確定,"Bauhaus functionalism is positioned as one of the main sources of the International Style, named in 1932"
 L_LEG,STOOL_60,可能にした,L レッグの曲木技法が、脚と天板だけの単純な構成と積み重ねを可能にした,,1933,確定,The L-leg bentwood technique enabled the stool's simple leg-and-top construction and stacking
+LILLY_REICH,BARCELONA_CHAIR,制作,1929年バルセロナ万博ドイツ館の家具・内装をミース・ファン・デル・ローエと協働して設計した。,,1929,確定,Collaborated with Mies van der Rohe on the furniture and interior program for the 1929 Barcelona Pavilion.
+LILLY_REICH,BRNO_CHAIR,制作,1930年トゥーゲントハット邸のためにミース・ファン・デル・ローエと共同設計した。,,1930,確定,Co-designed with Mies van der Rohe for the Tugendhat House (1930).
+MIES_VAN_DER_ROHE,BRNO_CHAIR,制作,ミース・ファン・デル・ローエとリリー・ライヒの協働によるカンチレバー金属椅子。,,1930,確定,Cantilevered steel chair co-designed by Mies van der Rohe and Lilly Reich.
+LILLY_REICH,BAUHAUS_STYLE,帰属,1932年よりバウハウスで織物工房・インテリア設計科の指導に携わった。,,1932,確定,Directed the weaving and interior design workshops at the Bauhaus from 1932.
+BRNO_CHAIR,INTERNATIONAL_STYLE,帰属,ブルーノチェアは国際様式を代表する金属カンチレバー椅子である。,,1930,確定,The Brno Chair is an icon of International Style tubular/flat steel seating.
+KAARE_KLINT,DANISH_MODERN,確立,王立芸術アカデミー家具科（1924年設立）で人体寸法研究に基づくデンマーク・モダン教育を確立した。,,1924,確定,"Founded the Royal Danish Academy furniture school (1924), establishing Danish modern pedagogy."
+KAARE_KLINT,BORGE_MOGENSEN,師弟,ボーエ・モーエンセンは1938〜42年に王立芸術アカデミーでコーア・クリントに直接師事した。,,1938,確定,Børge Mogensen studied directly under Kaare Klint at the Royal Danish Academy (1938–1942).
+KAARE_KLINT,RED_CHAIR_KLINT,制作,コーア・クリントが1927年に設計した代表作。,,1927,確定,Designed by Kaare Klint in 1927.
+RED_CHAIR_KLINT,DANISH_MODERN,帰属,レッドチェアはデンマーク・モダンの出発点となる基準作である。,,1927,確定,The Red Chair is a foundational work of Danish modern furniture.
+HANS_J_WEGNER,Y_CHAIR,制作,ハンス・J・ウェグナーが1949年に設計した代表作。,,1949,確定,Designed by Hans J. Wegner in 1949.
+HANS_J_WEGNER,THE_CHAIR_JH501,制作,ハンス・J・ウェグナーが1949年に設計した代表作。,,1949,確定,Designed by Hans J. Wegner in 1949.
+Y_CHAIR,DANISH_MODERN,帰属,Yチェアはデンマーク・モダンを象徴する量産椅子である。,,1949,確定,The Wishbone Chair embodies Danish modern craft and serial comfort.
+THE_CHAIR_JH501,DANISH_MODERN,帰属,ザ・チェアはデンマーク・モダンの国際的評価を決定づけた代表作。,,1949,確定,The Chair propelled Danish modern furniture to global recognition.
+STEAM_BENDING_TECH,Y_CHAIR,可能にした,蒸気曲げ技法がYチェアの流れるような一体背もたれ曲線を実現可能にした。,,1949,確定,Steam bending enabled the seamless curved top rail of the Wishbone Chair.
+FINN_JUHL,CHIEFTAIN_CHAIR,制作,フィン・ユールが1949年に設計した代表作。,,1949,確定,Designed by Finn Juhl in 1949.
+CHIEFTAIN_CHAIR,DANISH_MODERN,帰属,チーフテンチェアはデンマーク・モダンの彫刻的潮流を代表する名作。,,1949,確定,The Chieftain Chair exemplifies the sculptural branch of Danish modern.
+FINN_JUHL,DANISH_MODERN,帰属,有機的・彫刻的家具でデンマーク・モダンの多様性を広げた。,,1949,推定,"Expanded Danish modern through organic, sculptural seating forms."
+ARNE_JACOBSEN,ANT_CHAIR,制作,アルネ・ヤコブセンが1952年にフリッツ・ハンセン社のために設計した。,,1952,確定,Designed by Arne Jacobsen for Fritz Hansen in 1952.
+ANT_CHAIR,DANISH_MODERN,帰属,アントチェアは北欧機能主義と量産技術を結ぶ代表作。,,1952,確定,The Ant Chair unites Danish modern sensibility with industrial lamination.
+ANT_CHAIR,INTERNATIONAL_STYLE,帰属,一枚成形合板と細身鋼脚の簡潔な構成は国際様式にも位置づけられる。,,1952,推定,Its minimal molded shell and tubular legs align closely with the International Style.
+BORGE_MOGENSEN,DANISH_MODERN,帰属,日常的で堅牢な木製家具によりデンマーク・モダンの大衆化を推進した。,,1947,推定,Advanced democratic everyday design within the Danish modern movement.
+INTERNATIONAL_STYLE,DANISH_MODERN,系譜,国際様式の機能主義と簡潔な形態観が、北欧の天然木手仕事と結びつきデンマーク・モダンへ展開した。,,1930,推定,International Style functionalism blended with Nordic timber craft to shape Danish modern.
+MOLDED_PLYWOOD_TECH,PAIMIO_CHAIR,可能にした,成形合板技法がアアルトのパイミオチェアの連続曲面を実現した。,,1932,確定,Molded plywood lamination enabled the continuous curved seat of the Paimio Chair.
+MOLDED_PLYWOOD_TECH,LCW_CHAIR,可能にした,三次元成形合板技術がイームズ夫妻のLCWチェアの量産を可能にした。,,1946,確定,3D molded plywood enabled mass production of the Eames LCW Chair.
+MOLDED_PLYWOOD_TECH,ANT_CHAIR,可能にした,単板積層プレス成形がアントチェアの一枚座面を実現可能にした。,,1952,確定,Molded plywood pressing enabled the Ant Chair's single curved shell.
+MOLDED_PLYWOOD_TECH,BUTTERFLY_STOOL,可能にした,成形合板技法が柳宗理バタフライスツールの対称二枚曲面を実現した。,,1954,確定,Molded plywood made Sori Yanagi's twin curved shells possible in serial production.
+MOLDED_PLYWOOD_TECH,KASHIWA_CHAIR,可能にした,厚物成形合板プレスが剣持勇・天童木工の柏戸イスの造形を可能にした。,,1961,確定,Thick molded plywood technology enabled Kenmochi's Kashiwado Chair at Tendo Mokko.
+MOLDED_PLYWOOD_TECH,TENDO_ZATSUKU,可能にした,成形合板による天板・脚の一体成形が天童木工の軽量な座卓を可能にした。,,1959,確定,Molded plywood leg lamination realized the lightweight Tendo Mokko low table.
+ISAMU_KENMOCHI,KASHIWA_CHAIR,制作,剣持勇が天童木工との協働で1961年に設計した代表作。,,1961,確定,Designed by Isamu Kenmochi in collaboration with Tendo Mokko (1961).
+SABURO_INUI,TENDO_ZATSUKU,制作,乾三郎が天童木工で1959年に発表した代表作の座卓。,,1959,確定,Designed by Saburo Inui at Tendo Mokko in 1959.
+DAISAKU_CHO,MOLDED_PLYWOOD_TECH,系譜,長大作は低座イスなどの家具で天童木工の成形合板技術を和室の暮らしへ応用した。,,1960,確定,Applied Tendo Mokko's molded plywood technology to low-seated Japanese domestic chairs.
+SORI_YANAGI,MOLDED_PLYWOOD_TECH,系譜,バタフライスツール制作を通じて天童木工と成形合板の可能性を国内外へ示した。,,1954,確定,Showcased molded plywood possibilities through his collaboration with Tendo Mokko on the Butterfly Stool.
+DIETER_RAMS,BRAUN_SK4_10,制作,1956年：MoMA収蔵品名 SK 4/10、掲載年1956（https://www.moma.org/collection/works/2649）,W-610,1956,確定,1956: MoMA lists model SK 4/10 with the date 1956.
+HANS_GUGELOT,BRAUN_SK4_10,制作,1956年：MoMA収蔵品名 SK 4/10、掲載年1956（https://www.moma.org/collection/works/2649）,W-610,1956,確定,1956: MoMA lists model SK 4/10 with the date 1956.
+DIETER_RAMS,BRAUN_T24,制作,1956年：MoMAがT 24の作者と1956年を記載（https://www.moma.org/collection/works/4133）,W-610,1956,確定,1956: MoMA credits the design and dates the T 24 to 1956.
+DIETER_RAMS,BRAUN_TP1,制作,1959年：MoMAがTP 1の作者と1959年を記載（https://www.moma.org/collection/works/2500）,W-610,1959,確定,1959: MoMA credits the design and dates the TP 1 to 1959.
+DIETER_RAMS,BRAUN_ET55,制作,1980年：MoMAがET 55を共同制作・1980年と記載（https://www.moma.org/collection/works/3697）,W-610,1980,確定,1980: MoMA lists joint authorship and dates the ET 55 to 1980.
+DIETRICH_LUBS,BRAUN_ET55,制作,1980年：MoMAがET 55を共同制作・1980年と記載（https://www.moma.org/collection/works/3697）,W-610,1980,確定,1980: MoMA lists joint authorship and dates the ET 55 to 1980.
+YASUO_KUROKI,SONY_WALKMAN_TPS_L2,制作,1979年：M+の設計者クレジット、発売年はソニー公式で照合（https://www.mplus.org.hk/en/collection/objects/sony-walkman-portable-cassette-player-model-tps-l2-2016623/）,W-610,1979,確定,1979: M+ credits the named designer; Sony verifies the 1979 launch.
+KOZO_OHSONE,SONY_WALKMAN_TPS_L2,制作,1979年：M+の設計者クレジット、発売年はソニー公式で照合（https://www.mplus.org.hk/en/collection/objects/sony-walkman-portable-cassette-player-model-tps-l2-2016623/）,W-610,1979,確定,1979: M+ credits the named designer; Sony verifies the 1979 launch.
+NAOTO_FUKASAWA,MUJI_WALL_CD_PLAYER,制作,1999年：MoMAが深澤直人と1999年を記載（https://www.moma.org/collection/works/94351）,W-610,1999,確定,1999: MoMA credits Naoto Fukasawa and gives the date 1999.
+NAOTO_FUKASAWA,KDDI_INFOBAR_2003,制作,2003年：MoMAの初代INFOBAR収蔵記録（https://www.moma.org/collection/works/113622）,W-610,2003,確定,"2003: MoMA collection entry for the original INFOBAR, dated 2003."
+NAOTO_FUKASAWA,PLUS_MINUS_ZERO_HUMIDIFIER,制作,2003年：MoMAと設計者公式が2003年を記載（https://www.moma.org/collection/works/105070）,W-610,2003,確定,2003: MoMA and the designer's studio both give the year 2003.
+ACHILLE_CASTIGLIONI,FLOS_ARCO,制作,1962年：Flos公式が兄弟の共同設計と1962年を記載（https://flos.com/en/us/stories/arco-a-design-icon.html）,W-610,1962,確定,1962: Flos credits both brothers and dates the design to 1962.
+PIER_GIACOMO_CASTIGLIONI,FLOS_ARCO,制作,1962年：Flos公式が兄弟の共同設計と1962年を記載（https://flos.com/en/us/stories/arco-a-design-icon.html）,W-610,1962,確定,1962: Flos credits both brothers and dates the design to 1962.
+ACHILLE_CASTIGLIONI,FLOS_SNOOPY,制作,1967年：Flosの製品史が兄弟の共同設計と1967年を記載（https://flos.com/en/us/iconic-products/）,W-610,1967,確定,1967: Flos's product history credits both brothers and dates it to 1967.
+PIER_GIACOMO_CASTIGLIONI,FLOS_SNOOPY,制作,1967年：Flosの製品史が兄弟の共同設計と1967年を記載（https://flos.com/en/us/iconic-products/）,W-610,1967,確定,1967: Flos's product history credits both brothers and dates it to 1967.
+ISAMU_NOGUCHI,NOGUCHI_AKARI,制作,1951年：ノグチ美術館のシリーズ史が作者と制作開始年を記載（https://shop.noguchi.org/blogs/stories/history-of-akari-light-sculptures）,W-610,1951,確定,1951: The Noguchi Museum names the designer and dates the series from 1951.
+SORI_YANAGI,YANAGI_STAINLESS_KETTLE,制作,1994年：柳工業デザイン研究会の作品・年譜に1994年と記載（https://yanagi-design.or.jp/works/486/）,W-610,1994,確定,1994: The Yanagi Design Institute lists the kettle and dates it to 1994.
