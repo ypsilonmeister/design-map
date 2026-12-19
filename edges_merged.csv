@@ -1,0 +1,33 @@
+始点,終点,種別,根拠,出所W番号,関係発見年,年確度（エッジ）,basis_en
+WALTER_GROPIUS,MARCEL_BREUER,師弟,ブロイヤーは1920年にバウハウスへ入学し、グロピウス校長の下で学んで家具工房のマイスターになった,,1920,確定,"Breuer entered the Bauhaus in 1920, studied under director Gropius, and became master of the furniture workshop"
+CHARLOTTE_PERRIAND,SORI_YANAGI,師弟,柳は1940年のペリアン来日に際して通訳と助手を務め、近代デザインの方法を間近で学んだ,,1940,確定,Yanagi served as interpreter and assistant during Perriand's 1940 stay in Japan and learned the methods of modern design at close hand
+WALTER_GROPIUS,BAUHAUS_STYLE,確立,グロピウスは1919年にバウハウスを創設し、その造形教育と工房の方向を定めた,,1919,確定,Gropius founded the Bauhaus in 1919 and set the direction of its design education and workshops
+MARCEL_BREUER,WASSILY_CHAIR,制作,ブロイヤーがバウハウス家具工房で1925年に設計した鋼管の椅子（モデル B3）,,1925,確定,Designed by Breuer at the Bauhaus furniture workshop in 1925 (Model B3)
+LE_CORBUSIER,LC2,制作,LCシリーズはコルビュジエ、ジャンヌレ、ペリアンの3人の設計で、1928年にまとめられた,,1928,確定,"The LC series was designed jointly by Le Corbusier, Jeanneret, and Perriand in 1928"
+PIERRE_JEANNERET,LC2,制作,LCシリーズはコルビュジエ、ジャンヌレ、ペリアンの3人の設計で、1928年にまとめられた,,1928,確定,"The LC series was designed jointly by Le Corbusier, Jeanneret, and Perriand in 1928"
+CHARLOTTE_PERRIAND,LC2,制作,LCシリーズはコルビュジエ、ジャンヌレ、ペリアンの3人の設計で、1928年にまとめられた,,1928,確定,"The LC series was designed jointly by Le Corbusier, Jeanneret, and Perriand in 1928"
+LE_CORBUSIER,LC4,制作,LCシリーズの一作として、3人の設計で1928年にまとめられた,,1928,確定,Designed by the same trio in 1928 as part of the LC series
+PIERRE_JEANNERET,LC4,制作,LCシリーズの一作として、3人の設計で1928年にまとめられた,,1928,確定,Designed by the same trio in 1928 as part of the LC series
+CHARLOTTE_PERRIAND,LC4,制作,LCシリーズの一作として、3人の設計で1928年にまとめられた,,1928,確定,Designed by the same trio in 1928 as part of the LC series
+MIES_VAN_DER_ROHE,BARCELONA_CHAIR,制作,1929年バルセロナ万博のドイツ館のために、ミースがリリー・ライヒと設計した,,1929,確定,Designed by Mies with Lilly Reich for the German Pavilion at the 1929 Barcelona exposition
+ALVAR_AALTO,PAIMIO_CHAIR,制作,アアルトがパイミオの結核療養所（1929–33）のために設計した成形合板の椅子,,1932,確定,Designed by Aalto for the Paimio tuberculosis sanatorium (1929–33)
+ALVAR_AALTO,STOOL_60,制作,アアルトが1933年に発表した、L レッグの積み重ねできるスツール,,1933,確定,"Presented by Aalto in 1933, a stackable stool on L-legs"
+CHARLES_EAMES,LCW_CHAIR,制作,イームズ夫妻が成形合板の研究から1945–46年に開発したラウンジチェア,,1946,確定,Developed by Charles and Ray Eames in 1945–46 from their molded-plywood research
+RAY_EAMES,LCW_CHAIR,制作,イームズ夫妻が成形合板の研究から1945–46年に開発したラウンジチェア,,1946,確定,Developed by Charles and Ray Eames in 1945–46 from their molded-plywood research
+SORI_YANAGI,BUTTERFLY_STOOL,制作,柳宗理が設計し1956年に発表した成形合板のスツール（設計は1954年）,,1954,確定,"Designed by Yanagi (1954) and announced in 1956, a molded-plywood stool"
+PIERRE_JEANNERET,CHANDIGARH_CHAIR,制作,ジャンヌレが1950年代にチャンディガールの公的建築のために設計した椅子群,,1955,推定,Chairs designed by Jeanneret in the 1950s for Chandigarh's public buildings
+LE_CORBUSIER,MODULOR,発明,コルビュジエが1943年から開発し、1948年に公表した寸法体系,,1948,確定,A dimension system Le Corbusier developed from 1943 and published in 1948
+ALVAR_AALTO,L_LEG,発明,アアルトが1933年にスツール60とともに実用化した曲木の脚の技法,,1933,確定,A bentwood leg technique Aalto put into practice in 1933 with Stool 60
+MARCEL_BREUER,BAUHAUS_STYLE,帰属,ブロイヤーはバウハウスの家具工房のマイスターを務めた,,1925,確定,Breuer served as master of the Bauhaus furniture workshop
+MIES_VAN_DER_ROHE,BAUHAUS_STYLE,帰属,ミースは1930年から閉校までバウハウス最後の校長を務めた,,1930,確定,Mies served as the last director of the Bauhaus from 1930 until its closure
+WASSILY_CHAIR,BAUHAUS_STYLE,帰属,バウハウスの家具工房から生まれた鋼管家具の代表作,,1925,確定,A representative tubular-steel work born in the Bauhaus furniture workshop
+WASSILY_CHAIR,INTERNATIONAL_STYLE,帰属,装飾を排した鋼管の造形は、国際様式の家具の典型とされる,,1927,推定,Its undecorated tubular-steel form is regarded as typical of International Style furniture
+LC2,INTERNATIONAL_STYLE,帰属,鋼管と標準型の考え方は、国際様式の家具を代表する,,1928,確定,Its tubular steel and standard-type thinking represent International Style furniture
+LC4,INTERNATIONAL_STYLE,帰属,鋼管フレームと機能の形は、国際様式の家具を代表する,,1928,確定,Its tubular-steel frame and functional form represent International Style furniture
+BARCELONA_CHAIR,INTERNATIONAL_STYLE,帰属,ドイツ館の造形は国際様式の到達点の一つとされる,,1929,確定,The German Pavilion's idiom is regarded as one of the high points of the International Style
+PAIMIO_CHAIR,INTERNATIONAL_STYLE,帰属,機能の要求から形を決めた近代家具として、国際様式の流れに置かれる,,1932,確定,"As modern furniture whose form follows functional demands, it stands in the International Style current"
+STOOL_60,INTERNATIONAL_STYLE,帰属,標準部品と量産の考え方は、国際様式の近代家具の典型とされる,,1933,確定,Its standardized parts and mass production are regarded as typical of International Style modern furniture
+LCW_CHAIR,INTERNATIONAL_STYLE,帰属,戦後の成形合板家具として、国際様式の近代家具の系譜に置かれる,,1946,確定,"As postwar molded-plywood furniture, it stands in the lineage of International Style modern furniture"
+CHANDIGARH_CHAIR,INTERNATIONAL_STYLE,帰属,近代建築と一体に設計された量産の木製家具として、国際様式の流れに置かれる,,1955,推定,"As quantity-made wooden furniture designed as one with modern architecture, it stands in the International Style current"
+BAUHAUS_STYLE,INTERNATIONAL_STYLE,系譜,バウハウスの機能主義は、1932年に名付けられた国際様式の主要な源流の一つと位置づけられる,,1932,確定,"Bauhaus functionalism is positioned as one of the main sources of the International Style, named in 1932"
+L_LEG,STOOL_60,可能にした,L レッグの曲木技法が、脚と天板だけの単純な構成と積み重ねを可能にした,,1933,確定,The L-leg bentwood technique enabled the stool's simple leg-and-top construction and stacking
