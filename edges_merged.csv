@@ -80,3 +80,29 @@ ACHILLE_CASTIGLIONI,FLOS_SNOOPY,制作,1967年：Flosの製品史が兄弟の共
 PIER_GIACOMO_CASTIGLIONI,FLOS_SNOOPY,制作,1967年：Flosの製品史が兄弟の共同設計と1967年を記載（https://flos.com/en/us/iconic-products/）,W-610,1967,確定,1967: Flos's product history credits both brothers and dates it to 1967.
 ISAMU_NOGUCHI,NOGUCHI_AKARI,制作,1951年：ノグチ美術館のシリーズ史が作者と制作開始年を記載（https://shop.noguchi.org/blogs/stories/history-of-akari-light-sculptures）,W-610,1951,確定,1951: The Noguchi Museum names the designer and dates the series from 1951.
 SORI_YANAGI,YANAGI_STAINLESS_KETTLE,制作,1994年：柳工業デザイン研究会の作品・年譜に1994年と記載（https://yanagi-design.or.jp/works/486/）,W-610,1994,確定,1994: The Yanagi Design Institute lists the kettle and dates it to 1994.
+HERBERT_BAYER,BAUHAUS_STYLE,帰属,1921年にバウハウスへ入学し、1925年のデッサウ移転後は印刷・広告工房の若手マイスターを務めた,W-611,1921,確定,Entered the Bauhaus in 1921 and after the 1925 move to Dessau served as young master of the printing and advertising workshop
+HERBERT_BAYER,UNIVERSAL_TYPEFACE,制作,1925年にデッサウのバウハウスで小文字だけの書体を構想した,W-611,1925,確定,Designed his lowercase-only alphabet at the Dessau Bauhaus in 1925
+MOHOLY_NAGY,BAUHAUS_STYLE,帰属,1923年にイッテンの後任としてバウハウスに招かれ、1928年まで教えた,W-611,1923,確定,Invited to the Bauhaus in 1923 as Itten's successor and taught there until 1928
+MOHOLY_NAGY,NEW_TYPOGRAPHY,系譜,1923年のバウハウス展カタログに寄せた小論「新しいタイポグラフィ」が、チヒョルトの書名と主張に先立つ,W-611,1923,確定,His short essay 'The New Typography' in the 1923 Bauhaus exhibition catalogue preceded Tschichold's title and argument
+BAUHAUS_STYLE,NEW_TYPOGRAPHY,可能にした,チヒョルトは1923年のヴァイマールのバウハウス展を見て、新しい組版へ転じた,W-611,1923,確定,Tschichold turned to the new typography after seeing the 1923 Bauhaus exhibition in Weimar
+JAN_TSCHICHOLD,NEW_TYPOGRAPHY,制作,1928年にベルリンで『ニュー・タイポグラフィ』を刊行した,W-611,1928,確定,Published Die neue Typographie in Berlin in 1928
+NEW_TYPOGRAPHY,SWISS_STYLE,系譜,非対称の構成とサンセリフという原則が、戦後スイスの様式の土台になった,W-611,1950,推定,Its principles of asymmetric composition and sans-serif type became the basis of the postwar Swiss style
+AKZIDENZ_GROTESK,HELVETICA,系譜,ノイエ・ハース・グロテスクは、アクチデンツ・グロテスクに対抗しうるサンセリフとして、それを手本に設計された,W-611,1957,確定,"Neue Haas Grotesk was designed with Akzidenz-Grotesk as its model, to compete with it"
+AKZIDENZ_GROTESK,SWISS_STYLE,帰属,1950年代のスイスのデザイナーたちが標準の書体として好んで用いた,W-611,1950,推定,Favoured as a standard face by Swiss designers in the 1950s
+HELVETICA,SWISS_STYLE,帰属,スイス・スタイルを代表する書体として国際的に広まった,W-611,1960,推定,Spread internationally as the representative typeface of the Swiss Style
+ADRIAN_FRUTIGER,UNIVERS,制作,パリのドベルニ＝エ・ペニョ活字鋳造所で設計し、1957年に発表した,W-611,1957,確定,Designed at the Deberny &amp; Peignot foundry in Paris and released in 1957
+UNIVERS,EMIL_RUDER,可能にした,ルーダーは著書『タイポグラフィ』（1967年）をユニバースで組み、その体系的な家族を教材に使った,W-611,1967,確定,Ruder set his book Typographie (1967) in Univers and used its systematic family as teaching material
+EMIL_RUDER,SWISS_STYLE,帰属,1942年からバーゼル工芸学校でタイポグラフィを教え、バーゼルの流れを形づくった,W-611,1942,確定,Taught typography at the Basel School of Design from 1942 and shaped its tradition
+ARMIN_HOFMANN,SWISS_STYLE,帰属,1947年からバーゼル工芸学校で教え、ルーダーとともにバーゼルの教育を担った,W-611,1947,確定,"Taught at the Basel School of Design from 1947, leading its teaching alongside Ruder"
+MULLER_BROCKMANN,SWISS_STYLE,帰属,チューリッヒで演奏会ポスターなどを手がけ、様式の代表的な実践者となった,W-611,1950,推定,His Zurich concert posters and other work made him a leading practitioner of the style
+MULLER_BROCKMANN,NEUE_GRAFIK,制作,1958年、ローゼ、ノイブルク、ヴィヴァレッリとともに創刊した,W-611,1958,確定,"Founded the journal in 1958 with Lohse, Neuburg and Vivarelli"
+NEUE_GRAFIK,SWISS_STYLE,可能にした,3言語の誌面でスイスの仕事を紹介し、様式を国外へ広めた,W-611,1958,確定,Its trilingual pages presented Swiss work and spread the style abroad
+MULLER_BROCKMANN,GRID_SYSTEMS,制作,1981年に『グリッドシステム』を刊行した,W-611,1981,確定,Published Grid Systems in Graphic Design in 1981
+NEW_TYPOGRAPHY,HIROMU_HARA,可能にした,原弘は1931〜32年に『新活版術研究』を編訳し、チヒョルトやモホイ＝ナジの論を日本に紹介した,W-611,1931,推定,"Hara edited and translated New Typography Research (1931–32), introducing the ideas of Tschichold and Moholy-Nagy to Japan"
+BAUHAUS_STYLE,KAWAKITA_RENSHICHIRO,可能にした,川喜田はバウハウスの基礎教育を手本に、1932年に新建築工芸学院を開いた,W-611,1932,推定,Kawakita founded the Shin Kenchiku Kogei Gakuin in 1932 on the model of the Bauhaus preliminary course
+KAWAKITA_RENSHICHIRO,YUSAKU_KAMEKURA,師弟,亀倉は1935年に新建築工芸学院で学び、川喜田から構成の基礎を教わった,W-611,1935,確定,Kamekura studied at the Shin Kenchiku Kogei Gakuin in 1935 and learned the basics of composition from Kawakita
+YUSAKU_KAMEKURA,TOKYO_1964_POSTERS,制作,1960年に指名コンペでエンブレムが選ばれ、公式ポスター第1号（1961年）から第3号（1963年）を制作した,W-611,1961,確定,"His emblem was chosen in an invited competition in 1960, and he produced official posters No. 1 (1961) to No. 3 (1963)"
+YUSAKU_KAMEKURA,NIPPON_DESIGN_CENTER,確立,設立の中心となり専務取締役に就いた（1962年に独立）,W-611,1959,確定,"Led its founding and served as managing director, leaving in 1962"
+HIROMU_HARA,NIPPON_DESIGN_CENTER,確立,設立に参加し、取締役（のち1969年に社長）を務めた,W-611,1959,確定,Took part in its founding as a director and became its president in 1969
+IKKO_TANAKA,NIPPON_DESIGN_CENTER,帰属,1960年の創立に参画し、1963年に独立するまで在籍した,W-611,1960,確定,Joined at its founding in 1960 and stayed until going independent in 1963
+IKKO_TANAKA,MUJI_IDENTITY,制作,1980年の無印良品の誕生にあたり、企画とアートディレクションを担った,W-611,1980,確定,Directed the concept and art direction when Muji was launched in 1980
