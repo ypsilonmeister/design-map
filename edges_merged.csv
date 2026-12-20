@@ -165,3 +165,16 @@ DIETRICH_LUBS,BRAUN_AW10,制作,1989年。ブラウン AW10の設計者として
 SONY_WALKMAN_TPS_L2,SONY_WALKMAN_WM2,系譜,1979年初代の後続に位置するソニーの第2世代カセット型。初代の設計者をそのまま転記しない。,,1981,確定,Sony's second cassette Walkman generation followed the 1979 debut; it does not inherit the original's individual credits.
 APPLE_IMAC_G3_1998,APPLE_IMAC_G4_2002,系譜,一体型iMacの後続世代。可動液晶への再設計で、旧筐体の流用ではない。,,2002,確定,"A successor generation of the all-in-one iMac, redesigned around a movable display."
 DYSON_G_FORCE,DYSON_DC01,可能にした,日本でのG-Forceの商業的成功が英国でのDC01生産を資金面で支えた。,,1993,確定,The commercial success of G-Force in Japan helped fund production of DC01 in Britain.
+SONY_CDP_101,SONY_DISCMAN_D50,系譜,家庭用CDP-101の発売後、小型CD機の開発課題からD-50が生まれた。,,1984,確定,The D-50 followed Sony's documented effort to shrink CD playback after the CDP-101.
+SONY_DISCMAN_D50,SONY_CD_WALKMAN_DE01,系譜,同じソニー携帯CD機の後続世代。直接の機構流用は示さない。,,1999,確定,"A later generation of Sony portable CD players, not proof of identical mechanisms."
+SONY_WALKMAN_TPS_L2,SONY_MD_WALKMAN_MZ1,系譜,ソニー公式史が初代以後のウォークマンを媒体別に記録。MDへの製品系列の展開で、回路の継承ではない。,,1992,確定,"Sony's product history documents the family expanding into MiniDisc, not circuitry inherited from the cassette model."
+SONY_WALKMAN_TPS_L2,SONY_MEMORY_STICK_WALKMAN_NWMS7,系譜,携帯音楽の同じウォークマン系列をカード媒体に展開。カセット機からの直接の設計派生ではない。,,1999,確定,"An expansion of the same product family into card storage, not a direct engineering derivation from cassette hardware."
+SONY_AIBO_ERS110,SONY_AIBO_ERS210,系譜,ソニーが第2世代と明記した後継機。初代の外観クレジットは引き継がない。,,2000,確定,Sony explicitly presents it as the second generation; the original appearance credit is not carried over.
+SONY_AIBO_ERS210,SONY_AIBO_ERS7,系譜,同じAIBOシリーズの後代モデル。中間のモデルを省略した年代の線。,,2003,確定,A later AIBO model; the chronology omits intervening products.
+SONY_AIBO_ERS7,SONY_AIBO_ERS1000,系譜,自律型エンターテインメントロボットの再展開として公式発表。連続した同一設計とはしない。,,2017,確定,"Officially announced as an evolution of the entertainment robot, not continuous reuse of a single design."
+TOSHIBA_MK5002MAL_HDD,APPLE_IPOD_2001,可能にした,小型ディスクが初代iPodの音楽保存部品として採用された。,,2001,確定,The compact disk drive was the music-storage component in the original iPod.
+NAOTO_FUKASAWA,KDDI_NEON_2006,制作,深澤直人の設計事務所がneonを当該年のプロジェクトとして掲載。,,2006,確定,Fukasawa's design studio lists the work under the stated year.
+NAOTO_FUKASAWA,PLUS_MINUS_ZERO_HOT_WATER_DISPENSER,制作,深澤直人の設計事務所が±0 電気ポットを当該年のプロジェクトとして掲載。,,2004,推定,Fukasawa's design studio lists the work under the stated year.
+NAOTO_FUKASAWA,MUJI_FUKASAWA_TOASTER_2014,制作,深澤直人の設計事務所が無印良品 ポップアップトースターを当該年のプロジェクトとして掲載。,,2014,推定,Fukasawa's design studio lists the work under the stated year.
+NAOTO_FUKASAWA,MUJI_FUKASAWA_MICROWAVE_2014,制作,深澤直人の設計事務所が無印良品 電子レンジを当該年のプロジェクトとして掲載。,,2014,推定,Fukasawa's design studio lists the work under the stated year.
+NAOTO_FUKASAWA,PANASONIC_LIVING_STATION_2008,制作,深澤直人の設計事務所がパナソニック Living Stationを当該年のプロジェクトとして掲載。,,2008,推定,Fukasawa's design studio lists the work under the stated year.
