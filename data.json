@@ -5,8 +5,8 @@
    "name": "ヴァルター・グロピウス（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "1919年にバウハウスを創設し、芸術と工業の統合を掲げたドイツ出身の建築家・教育者（1883–1969）。",
-   "year": 1883,
+   "desc": "1919年にバウハウスを創設し、芸術と工業の統合を掲げたドイツ出身の建築家・教育者（1883–1969）。（1883年生）",
+   "year": 1919,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -18,15 +18,15 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "German architect and educator who founded the Bauhaus in 1919, uniting art and industry."
+   "desc_en": "German architect and educator who founded the Bauhaus in 1919, uniting art and industry. (born 1883)"
   },
   {
    "id": "MIES_VAN_DER_ROHE",
    "name": "ミース・ファン・デル・ローエ（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "ドイツ出身の近代建築の巨匠。バウハウス最後の校長を務め、バルセロナチェアを残した（1886–1969）。",
-   "year": 1886,
+   "desc": "ドイツ出身の近代建築の巨匠。バウハウス最後の校長を務め、バルセロナチェアを残した（1886–1969）。（1886年生）",
+   "year": 1929,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -38,15 +38,15 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "German master of modern architecture; last director of the Bauhaus and designer of the Barcelona Chair."
+   "desc_en": "German master of modern architecture; last director of the Bauhaus and designer of the Barcelona Chair. (born 1886)"
   },
   {
    "id": "LE_CORBUSIER",
    "name": "ル・コルビュジエ（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "スイス出身・フランスで活躍した20世紀の巨匠。LCシリーズの家具と寸法体系モデュロールで知られる（1887–1965）。",
-   "year": 1887,
+   "desc": "スイス出身・フランスで活躍した20世紀の巨匠。LCシリーズの家具と寸法体系モデュロールで知られる（1887–1965）。（1887年生）",
+   "year": 1928,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -58,15 +58,15 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Swiss-born architect active in France, known for the LC furniture series and the Modulor dimension system."
+   "desc_en": "Swiss-born architect active in France, known for the LC furniture series and the Modulor dimension system. (born 1887)"
   },
   {
    "id": "PIERRE_JEANNERET",
    "name": "ピエール・ジャンヌレ（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "コルビュジエの従弟で共同経営者。LCシリーズの共作と、チャンディガールの建築と家具で知られる（1896–1967）。",
-   "year": 1896,
+   "desc": "コルビュジエの従弟で共同経営者。LCシリーズの共作と、チャンディガールの建築と家具で知られる（1896–1967）。（1896年生）",
+   "year": 1928,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -78,15 +78,15 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Le Corbusier's cousin and partner, co-designer of the LC series and of Chandigarh's buildings and furniture."
+   "desc_en": "Le Corbusier's cousin and partner, co-designer of the LC series and of Chandigarh's buildings and furniture. (born 1896)"
   },
   {
    "id": "ALVAR_AALTO",
    "name": "アルヴァ・アアルト（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "フィンランドの建築家。曲木の L レッグとスツール60で、木の近代家具を切り開いた（1898–1976）。",
-   "year": 1898,
+   "desc": "フィンランドの建築家。曲木の L レッグとスツール60で、木の近代家具を切り開いた（1898–1976）。（1898年生）",
+   "year": 1932,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -98,15 +98,15 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Finnish architect who opened the way for modern wooden furniture with the bentwood L-leg and Stool 60."
+   "desc_en": "Finnish architect who opened the way for modern wooden furniture with the bentwood L-leg and Stool 60. (born 1898)"
   },
   {
    "id": "CHARLOTTE_PERRIAND",
    "name": "シャルロット・ペリアン（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "フランスのデザイナー。コルビュジエのアトリエで LC シリーズを共作し、1940年に来日して日本の工芸と向き合った（1903–1999）。",
-   "year": 1903,
+   "desc": "フランスのデザイナー。コルビュジエのアトリエで LC シリーズを共作し、1940年に来日して日本の工芸と向き合った（1903–1999）。（1903年生）",
+   "year": 1928,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -118,15 +118,15 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "French designer who co-created the LC series at Le Corbusier's atelier and engaged with Japanese craft after visiting Japan in 1940."
+   "desc_en": "French designer who co-created the LC series at Le Corbusier's atelier and engaged with Japanese craft after visiting Japan in 1940. (born 1903)"
   },
   {
    "id": "MARCEL_BREUER",
    "name": "マルセル・ブロイヤー（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "ハンガリー出身。バウハウスの家具工房を率い、鋼管家具ワシリーチェアを生んだ（1902–1981）。",
-   "year": 1902,
+   "desc": "ハンガリー出身。バウハウスの家具工房を率い、鋼管家具ワシリーチェアを生んだ（1902–1981）。（1902年生）",
+   "year": 1925,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -138,15 +138,15 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Hungarian-born designer who led the Bauhaus furniture workshop and created the tubular-steel Wassily Chair."
+   "desc_en": "Hungarian-born designer who led the Bauhaus furniture workshop and created the tubular-steel Wassily Chair. (born 1902)"
   },
   {
    "id": "CHARLES_EAMES",
    "name": "チャールズ・イームズ（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "米国のデザイナー。妻レイと成形合板の家具を開発し、戦後の量産家具を変えた（1907–1978）。",
-   "year": 1907,
+   "desc": "米国のデザイナー。妻レイと成形合板の家具を開発し、戦後の量産家具を変えた（1907–1978）。（1907年生）",
+   "year": 1946,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -158,15 +158,15 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "American designer who, with his wife Ray, developed molded-plywood furniture and changed postwar mass-produced furniture."
+   "desc_en": "American designer who, with his wife Ray, developed molded-plywood furniture and changed postwar mass-produced furniture. (born 1907)"
   },
   {
    "id": "RAY_EAMES",
    "name": "レイ・イームズ（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "米国のデザイナー・画家。チャールズと共同で成形合板家具や展示・映像を手がけた（1912–1988）。",
-   "year": 1912,
+   "desc": "米国のデザイナー・画家。チャールズと共同で成形合板家具や展示・映像を手がけた（1912–1988）。（1912年生）",
+   "year": 1946,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -178,15 +178,15 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "American designer and artist who worked jointly with Charles on molded-plywood furniture, exhibitions, and films."
+   "desc_en": "American designer and artist who worked jointly with Charles on molded-plywood furniture, exhibitions, and films. (born 1912)"
   },
   {
    "id": "SORI_YANAGI",
    "name": "柳宗理（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "日本の工業デザイナー。バタフライスツールで知られ、民藝の目と工業生産を結んだ（1915–2011）。",
-   "year": 1915,
+   "desc": "日本の工業デザイナー。バタフライスツールで知られ、民藝の目と工業生産を結んだ（1915–2011）。（1915年生）",
+   "year": 1954,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -198,7 +198,7 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Japanese industrial designer known for the Butterfly Stool, joining the eye of mingei folk craft with industrial production."
+   "desc_en": "Japanese industrial designer known for the Butterfly Stool, joining the eye of mingei folk craft with industrial production. (born 1915)"
   },
   {
    "id": "BAUHAUS_STYLE",
@@ -465,8 +465,8 @@
    "name": "リリー・ライヒ（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "バウハウスおよびミースとの協働で鋼管家具・展示空間を牽引したドイツのデザイナー。バルセロナ・パビリオンの内装・家具設計を共同で担った。",
-   "year": 1885,
+   "desc": "バウハウスおよびミースとの協働で鋼管家具・展示空間を牽引したドイツのデザイナー。バルセロナ・パビリオンの内装・家具設計を共同で担った。（1885年生）",
+   "year": 1929,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -478,7 +478,7 @@
    "epoch_en": "Modernist furniture & exhibition design",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "German modernist designer who collaborated closely with Mies van der Rohe on tubular steel furniture and exhibition spaces, including the Barcelona Pavilion."
+   "desc_en": "German modernist designer who collaborated closely with Mies van der Rohe on tubular steel furniture and exhibition spaces, including the Barcelona Pavilion. (born 1885)"
   },
   {
    "id": "BRNO_CHAIR",
@@ -525,8 +525,8 @@
    "name": "コーア・クリント（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "人体寸法と歴史的名作の比率分析を教育に導入し、「デンマーク近代家具の父」と呼ばれる建築家・家具デザイナー。",
-   "year": 1888,
+   "desc": "人体寸法と歴史的名作の比率分析を教育に導入し、「デンマーク近代家具の父」と呼ばれる建築家・家具デザイナー。（1888年生）",
+   "year": 1924,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -538,7 +538,7 @@
    "epoch_en": "Anthropometry and classic typology",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Danish architect and educator known as the father of modern Danish furniture design, pioneering anthropometric study and historical reinterpretation."
+   "desc_en": "Danish architect and educator known as the father of modern Danish furniture design, pioneering anthropometric study and historical reinterpretation. (born 1888)"
   },
   {
    "id": "RED_CHAIR_KLINT",
@@ -565,8 +565,8 @@
    "name": "ハンス・J・ウェグナー（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "生涯に500脚以上の椅子を設計し、無垢材の造形と座り心地を極めたデンマークの家具デザイナー。",
-   "year": 1914,
+   "desc": "生涯に500脚以上の椅子を設計し、無垢材の造形と座り心地を極めたデンマークの家具デザイナー。（1914年生）",
+   "year": 1949,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -578,7 +578,7 @@
    "epoch_en": "Master of sculpted timber seating",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Prolific Danish furniture designer who created over 500 chairs, perfecting sculpted solid-wood joinery and comfort."
+   "desc_en": "Prolific Danish furniture designer who created over 500 chairs, perfecting sculpted solid-wood joinery and comfort. (born 1914)"
   },
   {
    "id": "Y_CHAIR",
@@ -625,9 +625,9 @@
    "name": "フィン・ユール（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "構造フレームから座面・背もたれを浮かせる彫刻的アプローチで「家具の彫刻家」と呼ばれたデンマークの建築家・デザイナー。",
-   "year": 1912,
-   "yearConf": "確定",
+   "desc": "構造フレームから座面・背もたれを浮かせる彫刻的アプローチで「家具の彫刻家」と呼ばれたデンマークの建築家・デザイナー。（1912年生）",
+   "year": 1949,
+   "yearConf": "推定",
    "source": null,
    "step": 1,
    "wiki": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%B3%E3%83%BB%E3%83%A6%E3%83%BC%E3%83%AB",
@@ -638,7 +638,7 @@
    "epoch_en": "Organic sculptural modernism",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Danish architect celebrated for sculptural, organic wooden chairs that visually separate seating shells from structural frames."
+   "desc_en": "Danish architect celebrated for sculptural, organic wooden chairs that visually separate seating shells from structural frames. (born 1912)"
   },
   {
    "id": "CHIEFTAIN_CHAIR",
@@ -665,8 +665,8 @@
    "name": "アルネ・ヤコブセン（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "建築から家具・カトラリーまで一貫設計し、成形合板・FRPを用いた量産椅子で北欧モダンの代表格となった。",
-   "year": 1902,
+   "desc": "建築から家具・カトラリーまで一貫設計し、成形合板・FRPを用いた量産椅子で北欧モダンの代表格となった。（1902年生）",
+   "year": 1952,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -678,7 +678,7 @@
    "epoch_en": "Serial shell seating in Nordic modernism",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Danish architect and designer famed for integrated modernist design and iconic molded plywood and shell chairs."
+   "desc_en": "Danish architect and designer famed for integrated modernist design and iconic molded plywood and shell chairs. (born 1902)"
   },
   {
    "id": "ANT_CHAIR",
@@ -705,9 +705,9 @@
    "name": "ボーエ・モーエンセン（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "コーア・クリントの教えを継ぎ、大衆が日常的に使える頑丈で誠実な木製家具を追求したデンマークのデザイナー。",
-   "year": 1914,
-   "yearConf": "確定",
+   "desc": "コーア・クリントの教えを継ぎ、大衆が日常的に使える頑丈で誠実な木製家具を追求したデンマークのデザイナー。（1914年生）",
+   "year": 1947,
+   "yearConf": "推定",
    "source": null,
    "step": 1,
    "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%BC%E3%82%A8%E3%83%BB%E3%83%A2%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%BB%E3%83%B3",
@@ -718,7 +718,7 @@
    "epoch_en": "Democratic everyday woodcraft",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Danish furniture designer trained under Kaare Klint who championed honest, durable, democratic wooden furniture."
+   "desc_en": "Danish furniture designer trained under Kaare Klint who championed honest, durable, democratic wooden furniture. (born 1914)"
   },
   {
    "id": "MOLDED_PLYWOOD_TECH",
@@ -765,8 +765,8 @@
    "name": "剣持勇（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "戦後日本のインダストリアルデザイン草創期を牽引し、籐・成形合板・FRPを用いた名作家具を多数残したデザイナー。",
-   "year": 1912,
+   "desc": "戦後日本のインダストリアルデザイン草創期を牽引し、籐・成形合板・FRPを用いた名作家具を多数残したデザイナー。（1912年生）",
+   "year": 1961,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -778,7 +778,7 @@
    "epoch_en": "Pioneering Japanese modern furniture",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Pioneer of postwar Japanese industrial design renowned for innovative seating in rattan, molded plywood, and fiberglass."
+   "desc_en": "Pioneer of postwar Japanese industrial design renowned for innovative seating in rattan, molded plywood, and fiberglass. (born 1912)"
   },
   {
    "id": "KASHIWA_CHAIR",
@@ -805,8 +805,8 @@
    "name": "乾三郎（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "天童木工に所属し、成形合板の量産性と日本建築に合う低座の美を融合させた家具デザイナー。",
-   "year": 1911,
+   "desc": "天童木工に所属し、成形合板の量産性と日本建築に合う低座の美を融合させた家具デザイナー。（1911年生）",
+   "year": 1959,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -818,7 +818,7 @@
    "epoch_en": "Molded plywood meets Japanese interiors",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "In-house designer at Tendo Mokko who fused molded plywood manufacturing with low-seated Japanese domestic aesthetics."
+   "desc_en": "In-house designer at Tendo Mokko who fused molded plywood manufacturing with low-seated Japanese domestic aesthetics. (born 1911)"
   },
   {
    "id": "TENDO_ZATSUKU",
@@ -845,8 +845,8 @@
    "name": "長大作（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "和室と洋室の双方に馴染む「低座イス」を設計し、日本独自の暮らしに根ざしたモダン家具を切り開いたデザイナー。",
-   "year": 1921,
+   "desc": "和室と洋室の双方に馴染む「低座イス」を設計し、日本独自の暮らしに根ざしたモダン家具を切り開いたデザイナー。（1921年生）",
+   "year": 1960,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -858,15 +858,15 @@
    "epoch_en": "Modernizing low-seated Japanese living",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Japanese furniture designer known for the Teiza-isu (low chair), bridging tatami living and modern ergonomic seating."
+   "desc_en": "Japanese furniture designer known for the Teiza-isu (low chair), bridging tatami living and modern ergonomic seating. (born 1921)"
   },
   {
    "id": "DIETER_RAMS",
    "name": "ディーター・ラムス（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "ブラウン製品の工業デザイナー。",
-   "year": 1932,
+   "desc": "ブラウン製品の工業デザイナー。（1932年生）",
+   "year": 1956,
    "yearConf": "確定",
    "source": null,
    "step": 2,
@@ -878,15 +878,15 @@
    "epoch_en": "From a player with a clear lid to portable radios.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Industrial designer of Braun products."
+   "desc_en": "Industrial designer of Braun products. (born 1932)"
   },
   {
    "id": "HANS_GUGELOT",
    "name": "ハンス・グゲロット（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "ブラウンSK 4系の共同設計者。",
-   "year": 1920,
+   "desc": "ブラウンSK 4系の共同設計者。（1920年生）",
+   "year": 1954,
    "yearConf": "確定",
    "source": null,
    "step": 2,
@@ -898,15 +898,15 @@
    "epoch_en": "Designed a new housing for home audio with Rams.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Co-designer of the Braun SK 4 series."
+   "desc_en": "Co-designer of the Braun SK 4 series. (born 1920)"
   },
   {
    "id": "DIETRICH_LUBS",
    "name": "ディートリヒ・ルプス（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "ブラウンET 55の共同設計者。",
-   "year": 1938,
+   "desc": "ブラウンET 55の共同設計者。（1938年生）",
+   "year": 1980,
    "yearConf": "確定",
    "source": null,
    "step": 2,
@@ -918,15 +918,15 @@
    "epoch_en": "Organized calculator controls through position and color.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Co-designer of the Braun ET 55."
+   "desc_en": "Co-designer of the Braun ET 55. (born 1938)"
   },
   {
    "id": "YASUO_KUROKI",
    "name": "黒木靖夫（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "初代ウォークマンの設計に関わったソニーのデザイナー。",
-   "year": 1932,
+   "desc": "初代ウォークマンの設計に関わったソニーのデザイナー。（1932年生）",
+   "year": 1979,
    "yearConf": "確定",
    "source": null,
    "step": 2,
@@ -938,15 +938,15 @@
    "epoch_en": "Part of the team behind a stereo meant to go outside.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Sony designer credited on the first Walkman."
+   "desc_en": "Sony designer credited on the first Walkman. (born 1932)"
   },
   {
    "id": "KOZO_OHSONE",
    "name": "大曽根幸三（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "初代ウォークマンの設計・開発に関わったソニーの技術者。",
-   "year": 1933,
+   "desc": "初代ウォークマンの設計・開発に関わったソニーの技術者。（1933年生）",
+   "year": 1979,
    "yearConf": "確定",
    "source": null,
    "step": 2,
@@ -958,15 +958,15 @@
    "epoch_en": "Helped turn a portable player into a product on a tight schedule.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Sony engineer credited on the first Walkman."
+   "desc_en": "Sony engineer credited on the first Walkman. (born 1933)"
   },
   {
    "id": "NAOTO_FUKASAWA",
    "name": "深澤直人（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "家電や携帯電話を手がけるプロダクトデザイナー。",
-   "year": 1956,
+   "desc": "家電や携帯電話を手がけるプロダクトデザイナー。（1956年生）",
+   "year": 1999,
    "yearConf": "確定",
    "source": null,
    "step": 2,
@@ -978,15 +978,15 @@
    "epoch_en": "Brought the gesture of pulling a cord to CD playback.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Product designer of appliances and phones."
+   "desc_en": "Product designer of appliances and phones. (born 1956)"
   },
   {
    "id": "ACHILLE_CASTIGLIONI",
    "name": "アキッレ・カスティリオーニ（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "イタリアの照明・工業デザイナー。",
-   "year": 1918,
+   "desc": "イタリアの照明・工業デザイナー。（1918年生）",
+   "year": 1962,
    "yearConf": "確定",
    "source": null,
    "step": 2,
@@ -998,15 +998,15 @@
    "epoch_en": "With his brother, designed overhead light without ceiling suspension.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Italian lighting and industrial designer."
+   "desc_en": "Italian lighting and industrial designer. (born 1918)"
   },
   {
    "id": "PIER_GIACOMO_CASTIGLIONI",
    "name": "ピエル・ジャコモ・カスティリオーニ（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "ArcoとSnoopyの共同設計者。",
-   "year": 1913,
+   "desc": "ArcoとSnoopyの共同設計者。（1913年生）",
+   "year": 1962,
    "yearConf": "確定",
    "source": null,
    "step": 2,
@@ -1018,15 +1018,15 @@
    "epoch_en": "Used marble as both ballast and a defining material.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Co-designer of Arco and Snoopy."
+   "desc_en": "Co-designer of Arco and Snoopy. (born 1913)"
   },
   {
    "id": "ISAMU_NOGUCHI",
    "name": "イサム・ノグチ（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "岐阜の提灯技術を照明シリーズに活かした彫刻家。",
-   "year": 1904,
+   "desc": "岐阜の提灯技術を照明シリーズに活かした彫刻家。（1904年生）",
+   "year": 1947,
    "yearConf": "確定",
    "source": null,
    "step": 2,
@@ -1038,7 +1038,7 @@
    "epoch_en": "Bamboo and paper gave light a portable form.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Sculptor who used Gifu lantern craft in a lighting series."
+   "desc_en": "Sculptor who used Gifu lantern craft in a lighting series. (born 1904)"
   },
   {
    "id": "BRAUN_SK4_10",
@@ -1285,8 +1285,8 @@
    "name": "ヘルベルト・バイヤー（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "バウハウスで学び、のちに印刷・広告工房を率いたグラフィックデザイナー（1900–1985）。",
-   "year": 1900,
+   "desc": "バウハウスで学び、のちに印刷・広告工房を率いたグラフィックデザイナー（1900–1985）。（1900年生）",
+   "year": 1921,
    "yearConf": "確定",
    "source": null,
    "step": 3,
@@ -1298,7 +1298,7 @@
    "epoch_en": "With a single typeface that discarded capital letters, he challenged a basic convention of writing.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Graphic designer who studied at the Bauhaus and later led its printing and advertising workshop (1900–1985)."
+   "desc_en": "Graphic designer who studied at the Bauhaus and later led its printing and advertising workshop (1900–1985). (born 1900)"
   },
   {
    "id": "UNIVERSAL_TYPEFACE",
@@ -1325,8 +1325,8 @@
    "name": "モホイ＝ナジ（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "バウハウスで基礎教育と金属工房を受け持ち、写真と文字を組み合わせる表現を説いた美術家（1895–1946）。",
-   "year": 1895,
+   "desc": "バウハウスで基礎教育と金属工房を受け持ち、写真と文字を組み合わせる表現を説いた美術家（1895–1946）。（1895年生）",
+   "year": 1923,
    "yearConf": "確定",
    "source": null,
    "step": 3,
@@ -1338,15 +1338,15 @@
    "epoch_en": "Proposing 'typophoto', photography and type composed in a single image, he made printed matter a laboratory of vision.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Artist who taught the preliminary course and metal workshop at the Bauhaus and advocated combining photography with type (1895–1946)."
+   "desc_en": "Artist who taught the preliminary course and metal workshop at the Bauhaus and advocated combining photography with type (1895–1946). (born 1895)"
   },
   {
    "id": "JAN_TSCHICHOLD",
    "name": "ヤン・チヒョルト（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "左右非対称の組版とサンセリフを提唱し、のちに古典的な組版へ転じたタイポグラファー（1902–1974）。",
-   "year": 1902,
+   "desc": "左右非対称の組版とサンセリフを提唱し、のちに古典的な組版へ転じたタイポグラファー（1902–1974）。（1902年生）",
+   "year": 1928,
    "yearConf": "確定",
    "source": null,
    "step": 3,
@@ -1358,7 +1358,7 @@
    "epoch_en": "He became the young standard-bearer of the new typography and later criticized it himself, returning to the classical.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Typographer who championed asymmetric layout and sans-serif type, later turning to classical typography (1902–1974)."
+   "desc_en": "Typographer who championed asymmetric layout and sans-serif type, later turning to classical typography (1902–1974). (born 1902)"
   },
   {
    "id": "NEW_TYPOGRAPHY",
@@ -1425,9 +1425,9 @@
    "name": "ヨゼフ・ミューラー＝ブロックマン（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "チューリッヒの演奏会ポスターなどで知られ、グリッドによる構成を体系化したデザイナー（1914–1996）。",
-   "year": 1914,
-   "yearConf": "確定",
+   "desc": "チューリッヒの演奏会ポスターなどで知られ、グリッドによる構成を体系化したデザイナー（1914–1996）。（1914年生）",
+   "year": 1950,
+   "yearConf": "推定",
    "source": null,
    "step": 3,
    "wiki": "ヨゼフ・ミューラー＝ブロックマン",
@@ -1438,7 +1438,7 @@
    "epoch_en": "With posters that translated musical structure into geometric composition, he became the style's leading figure.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Designer known for his Zurich concert posters who systematized grid-based layout (1914–1996)."
+   "desc_en": "Designer known for his Zurich concert posters who systematized grid-based layout (1914–1996). (born 1914)"
   },
   {
    "id": "GRID_SYSTEMS",
@@ -1485,8 +1485,8 @@
    "name": "エミール・ルーダー（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "バーゼル工芸学校でタイポグラフィを教え、余白と対比を重んじたタイポグラファー（1914–1970）。",
-   "year": 1914,
+   "desc": "バーゼル工芸学校でタイポグラフィを教え、余白と対比を重んじたタイポグラファー（1914–1970）。（1914年生）",
+   "year": 1942,
    "yearConf": "確定",
    "source": null,
    "step": 3,
@@ -1498,15 +1498,15 @@
    "epoch_en": "His book Typographie (1967), set in Univers, is still read as a textbook.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Typographer who taught at the Basel School of Design and stressed white space and contrast (1914–1970)."
+   "desc_en": "Typographer who taught at the Basel School of Design and stressed white space and contrast (1914–1970). (born 1914)"
   },
   {
    "id": "ARMIN_HOFMANN",
    "name": "アーミン・ホフマン（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "バーゼル工芸学校で長く教え、形と対比の造形教育を築いたデザイナー（1920–2020）。",
-   "year": 1920,
+   "desc": "バーゼル工芸学校で長く教え、形と対比の造形教育を築いたデザイナー（1920–2020）。（1920年生）",
+   "year": 1947,
    "yearConf": "確定",
    "source": null,
    "step": 3,
@@ -1518,7 +1518,7 @@
    "epoch_en": "From his Basel classroom he sent a method of basic design out into design education worldwide.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Designer who taught for decades at the Basel School of Design and built a pedagogy of form and contrast (1920–2020)."
+   "desc_en": "Designer who taught for decades at the Basel School of Design and built a pedagogy of form and contrast (1920–2020). (born 1920)"
   },
   {
    "id": "HELVETICA",
@@ -1545,8 +1545,8 @@
    "name": "アドリアン・フルティガー（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "ユニバースやフルティガーを設計したスイス出身の書体デザイナー（1928–2015）。",
-   "year": 1928,
+   "desc": "ユニバースやフルティガーを設計したスイス出身の書体デザイナー（1928–2015）。（1928年生）",
+   "year": 1957,
    "yearConf": "確定",
    "source": null,
    "step": 3,
@@ -1558,7 +1558,7 @@
    "epoch_en": "At a Paris type foundry he designed typeface after typeface for the age of phototypesetting.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Swiss-born type designer of Univers and Frutiger (1928–2015)."
+   "desc_en": "Swiss-born type designer of Univers and Frutiger (1928–2015). (born 1928)"
   },
   {
    "id": "UNIVERS",
@@ -1585,8 +1585,8 @@
    "name": "原弘（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "ニュー・タイポグラフィを日本に紹介し、戦後は装丁と組織づくりで日本のグラフィックを支えたデザイナー（1903–1986）。",
-   "year": 1903,
+   "desc": "ニュー・タイポグラフィを日本に紹介し、戦後は装丁と組織づくりで日本のグラフィックを支えたデザイナー（1903–1986）。（1903年生）",
+   "year": 1951,
    "yearConf": "確定",
    "source": null,
    "step": 3,
@@ -1598,16 +1598,16 @@
    "epoch_en": "He called Tschichold and Bayer his teachers, yet rather than import sans-serif directly, he thought hard about setting Japanese.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Designer who introduced the New Typography to Japan and after the war supported Japanese graphic design through book design and organization (1903–1986)."
+   "desc_en": "Designer who introduced the New Typography to Japan and after the war supported Japanese graphic design through book design and organization (1903–1986). (born 1903)"
   },
   {
    "id": "KAWAKITA_RENSHICHIRO",
    "name": "川喜田煉七郎（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "バウハウスの基礎教育を手本に新建築工芸学院を開いた建築家・教育者（1902–1975）。",
-   "year": 1902,
-   "yearConf": "確定",
+   "desc": "バウハウスの基礎教育を手本に新建築工芸学院を開いた建築家・教育者（1902–1975）。（1902年生）",
+   "year": 1932,
+   "yearConf": "推定",
    "source": null,
    "step": 3,
    "wiki": "川喜田煉七郎",
@@ -1618,15 +1618,15 @@
    "epoch_en": "A small school in Ginza handed the Bauhaus approach to composition to young Japanese designers.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Architect and educator who founded the Shin Kenchiku Kogei Gakuin on the model of the Bauhaus preliminary course (1902–1975)."
+   "desc_en": "Architect and educator who founded the Shin Kenchiku Kogei Gakuin on the model of the Bauhaus preliminary course (1902–1975). (born 1902)"
   },
   {
    "id": "YUSAKU_KAMEKURA",
    "name": "亀倉雄策（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "1964年東京五輪のエンブレムと公式ポスターを手がけたグラフィックデザイナー（1915–1997）。",
-   "year": 1915,
+   "desc": "1964年東京五輪のエンブレムと公式ポスターを手がけたグラフィックデザイナー（1915–1997）。（1915年生）",
+   "year": 1938,
    "yearConf": "確定",
    "source": null,
    "step": 3,
@@ -1638,7 +1638,7 @@
    "epoch_en": "Starting on Nippon Kobo's overseas magazine, he went on to lead postwar designers' organizations and the Nippon Design Center.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Graphic designer of the 1964 Tokyo Olympics emblem and official posters (1915–1997)."
+   "desc_en": "Graphic designer of the 1964 Tokyo Olympics emblem and official posters (1915–1997). (born 1915)"
   },
   {
    "id": "TOKYO_1964_POSTERS",
@@ -1685,9 +1685,9 @@
    "name": "田中一光（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "琳派などの日本の伝統を幾何学的な構成に結びつけたグラフィックデザイナー（1930–2002）。",
-   "year": 1930,
-   "yearConf": "確定",
+   "desc": "琳派などの日本の伝統を幾何学的な構成に結びつけたグラフィックデザイナー（1930–2002）。（1930年生）",
+   "year": 1959,
+   "yearConf": "推定",
    "source": null,
    "step": 3,
    "wiki": "田中一光",
@@ -1698,7 +1698,7 @@
    "epoch_en": "Moving from an Osaka newspaper to Tokyo, he later shaped the face of the Saison Group's entire cultural enterprise.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Graphic designer who joined Japanese traditions such as the Rinpa school to geometric composition (1930–2002)."
+   "desc_en": "Graphic designer who joined Japanese traditions such as the Rinpa school to geometric composition (1930–2002). (born 1930)"
   },
   {
    "id": "MUJI_IDENTITY",
@@ -1725,8 +1725,8 @@
    "name": "原研哉（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "日本デザインセンターを拠点に、無印良品のアートディレクションや展覧会の企画を手がけるグラフィックデザイナー。",
-   "year": 1958,
+   "desc": "日本デザインセンターを拠点に、無印良品のアートディレクションや展覧会の企画を手がけるグラフィックデザイナー。（1958年生）",
+   "year": 1983,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -1738,7 +1738,7 @@
    "epoch_en": "In Designing Design he wrote of design as an 'empty vessel' that people fill, rather than as making more things.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Graphic designer based at the Nippon Design Center, known for Muji's art direction and for curating exhibitions."
+   "desc_en": "Graphic designer based at the Nippon Design Center, known for Muji's art direction and for curating exhibitions. (born 1958)"
   },
   {
    "id": "MUJI_HORIZON_POSTER",
@@ -1785,8 +1785,8 @@
    "name": "杉浦康平（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "雑誌と書籍のデザインを一新し、アジアの図像の研究でも知られるグラフィックデザイナー。",
-   "year": 1932,
+   "desc": "雑誌と書籍のデザインを一新し、アジアの図像の研究でも知られるグラフィックデザイナー。（1932年生）",
+   "year": 1964,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -1798,7 +1798,7 @@
    "epoch_en": "He composed covers as surfaces resonating with the contents and drew out the beauty of vertically set Mincho type.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Graphic designer who remade magazine and book design and is also known for his research on Asian iconography."
+   "desc_en": "Graphic designer who remade magazine and book design and is also known for his research on Asian iconography. (born 1932)"
   },
   {
    "id": "GINKA_COVERS",
@@ -1825,8 +1825,8 @@
    "name": "横尾忠則（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "土着的な図像とポップ・アートを混ぜたポスターで1960年代に注目された美術家・グラフィックデザイナー。",
-   "year": 1936,
+   "desc": "土着的な図像とポップ・アートを混ぜたポスターで1960年代に注目された美術家・グラフィックデザイナー。（1936年生）",
+   "year": 1960,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -1838,7 +1838,7 @@
    "epoch_en": "After seeing a Picasso exhibition in 1980, he turned to painting.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Artist and graphic designer who rose in the 1960s with posters mixing vernacular imagery and pop art."
+   "desc_en": "Artist and graphic designer who rose in the 1960s with posters mixing vernacular imagery and pop art. (born 1936)"
   },
   {
    "id": "KOSHIMAKI_OSEN_POSTER",
@@ -1865,8 +1865,8 @@
    "name": "佐藤卓（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "パッケージデザインを中心に、商品の顔を長く使えるものとして設計するグラフィックデザイナー。",
-   "year": 1955,
+   "desc": "パッケージデザインを中心に、商品の顔を長く使えるものとして設計するグラフィックデザイナー。（1955年生）",
+   "year": 1997,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -1878,7 +1878,7 @@
    "epoch_en": "He treated everyday packaging as a small public surface seen every day.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Graphic designer centred on packaging, who designs the faces of products to last."
+   "desc_en": "Graphic designer centred on packaging, who designs the faces of products to last. (born 1955)"
   },
   {
    "id": "XYLITOL_GUM_PACKAGE",
@@ -1925,8 +1925,8 @@
    "name": "ヴォルフガング・ワインガルト（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "バーゼルで教え、スイス・スタイルの規律を崩す実験的なタイポグラフィを進めたドイツ出身のデザイナー。",
-   "year": 1941,
+   "desc": "バーゼルで教え、スイス・スタイルの規律を崩す実験的なタイポグラフィを進めたドイツ出身のデザイナー。（1941年生）",
+   "year": 1968,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -1938,7 +1938,7 @@
    "epoch_en": "He tilted, layered and spaced type unevenly, stepping outside the grid.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "German-born designer who taught in Basel and pushed experimental typography that broke the discipline of the Swiss Style."
+   "desc_en": "German-born designer who taught in Basel and pushed experimental typography that broke the discipline of the Swiss Style. (born 1941)"
   },
   {
    "id": "NEW_WAVE_TYPOGRAPHY",
@@ -1965,9 +1965,9 @@
    "name": "エイプリル・グレイマン（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "バーゼルで学んだのち、早くからコンピュータを使ったグラフィックに取り組んだアメリカのデザイナー。",
-   "year": 1948,
-   "yearConf": "確定",
+   "desc": "バーゼルで学んだのち、早くからコンピュータを使ったグラフィックに取り組んだアメリカのデザイナー。（1948年生）",
+   "year": 1976,
+   "yearConf": "推定",
    "source": null,
    "step": 1,
    "wiki": null,
@@ -1978,7 +1978,7 @@
    "epoch_en": "In Los Angeles she layered New Wave typography with photography and video imagery.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "American designer who studied in Basel and took up computer-made graphics early."
+   "desc_en": "American designer who studied in Basel and took up computer-made graphics early. (born 1948)"
   },
   {
    "id": "DESIGN_QUARTERLY_133",
@@ -2025,8 +2025,8 @@
    "name": "エットレ・ソットサス（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "イタリアの建築家・デザイナー。モダニズムの均質さに異議を唱え、メンフィス運動を率いてポストモダン家具を切り開いた。",
-   "year": 1917,
+   "desc": "イタリアの建築家・デザイナー。モダニズムの均質さに異議を唱え、メンフィス運動を率いてポストモダン家具を切り開いた。（1917年生）",
+   "year": 1981,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -2038,7 +2038,7 @@
    "epoch_en": "Restored color, symbolism, and humor to furniture against strict functionalism.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Italian architect and designer who challenged modernist uniformity and led the Memphis Group into postmodern furniture."
+   "desc_en": "Italian architect and designer who challenged modernist uniformity and led the Memphis Group into postmodern furniture. (born 1917)"
   },
   {
    "id": "POSTMODERN_DESIGN",
@@ -2105,8 +2105,8 @@
    "name": "倉俣史朗（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "ガラス・アクリル・金属メッシュなどの素材で重力を消したような空間・家具を生み出した日本のデザイナー。",
-   "year": 1934,
+   "desc": "ガラス・アクリル・金属メッシュなどの素材で重力を消したような空間・家具を生み出した日本のデザイナー。（1934年生）",
+   "year": 1976,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -2118,7 +2118,7 @@
    "epoch_en": "Pushed postwar Japanese minimalism and poetic material experimentation to an extreme.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Japanese designer who crafted gravity-defying furniture and interiors using glass, acrylic, and expanded metal mesh."
+   "desc_en": "Japanese designer who crafted gravity-defying furniture and interiors using glass, acrylic, and expanded metal mesh. (born 1934)"
   },
   {
    "id": "GLASS_CHAIR",
@@ -2185,8 +2185,8 @@
    "name": "フィリップ・スタルク（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "フランスのプロダクト・インテリアデザイナー。古典様式の再解釈やプラスチック成形で日用品と家具を民主化した。",
-   "year": 1949,
+   "desc": "フランスのプロダクト・インテリアデザイナー。古典様式の再解釈やプラスチック成形で日用品と家具を民主化した。（1949年生）",
+   "year": 1990,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -2198,7 +2198,7 @@
    "epoch_en": "Defined the star-designer era from the 1980s into the 2000s.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "French product and interior designer who popularized contemporary furniture through witty reinterpretations of classic forms and molded plastics."
+   "desc_en": "French product and interior designer who popularized contemporary furniture through witty reinterpretations of classic forms and molded plastics. (born 1949)"
   },
   {
    "id": "INJECTION_MOLDED_POLYCARBONATE",
@@ -2245,8 +2245,8 @@
    "name": "ロン・アラッド（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "イスラエル出身のデザイナー・建築家。彫刻的な曲線や金属・樹脂の実験的成形で1980〜90年代の家具を更新した。",
-   "year": 1951,
+   "desc": "イスラエル出身のデザイナー・建築家。彫刻的な曲線や金属・樹脂の実験的成形で1980〜90年代の家具を更新した。（1951年生）",
+   "year": 1994,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -2258,7 +2258,7 @@
    "epoch_en": "Bridged one-off sculptural art furniture and industrial mass production.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Israeli-born designer and architect who reshaped 1980s–90s furniture through sculptural curves and experimental metal and plastic forms."
+   "desc_en": "Israeli-born designer and architect who reshaped 1980s–90s furniture through sculptural curves and experimental metal and plastic forms. (born 1951)"
   },
   {
    "id": "BOOKWORM_SHELF",
@@ -2285,8 +2285,8 @@
    "name": "マーク・ニューソン（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "オーストラリア出身のデザイナー。バイオモルフィックな連続曲面と金属板加工を駆使し、流麗な家具とプロダクトを手がけた。",
-   "year": 1963,
+   "desc": "オーストラリア出身のデザイナー。バイオモルフィックな連続曲面と金属板加工を駆使し、流麗な家具とプロダクトを手がけた。（1963年生）",
+   "year": 1986,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -2298,7 +2298,7 @@
    "epoch_en": "Fused biomorphic futurism with sculptural craft from the late 1980s.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Australian designer known for biomorphic continuous surfaces and crafted metal furniture and products."
+   "desc_en": "Australian designer known for biomorphic continuous surfaces and crafted metal furniture and products. (born 1963)"
   },
   {
    "id": "LOCKHEED_LOUNGE",
@@ -2325,8 +2325,8 @@
    "name": "ジャスパー・モリソン（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "イギリスのプロダクト・家具デザイナー。過剰な主張を排し日常に静かに馴染む造形を追求し、深澤直人とともに「スーパーノーマル」を提唱した。",
-   "year": 1959,
+   "desc": "イギリスのプロダクト・家具デザイナー。過剰な主張を排し日常に静かに馴染む造形を追求し、深澤直人とともに「スーパーノーマル」を提唱した。（1959年生）",
+   "year": 1999,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -2338,7 +2338,7 @@
    "epoch_en": "Built a quiet post-postmodern vision for everyday objects from the 1990s onward.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "British designer advocating quiet, unassuming everyday forms; co-creator of the Super Normal concept with Naoto Fukasawa."
+   "desc_en": "British designer advocating quiet, unassuming everyday forms; co-creator of the Super Normal concept with Naoto Fukasawa. (born 1959)"
   },
   {
    "id": "AIR_CHAIR",
@@ -2385,8 +2385,8 @@
    "name": "ジョナサン・アイブ（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "アップルのデザインチームを率い、複数世代の製品を手がけた。",
-   "year": 1967,
+   "desc": "アップルのデザインチームを率い、複数世代の製品を手がけた。（1967年生）",
+   "year": 1998,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -2398,15 +2398,15 @@
    "epoch_en": "Led Apple's design team on successive product generations.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Led Apple's design team on successive product generations."
+   "desc_en": "Led Apple's design team on successive product generations. (born 1967)"
   },
   {
    "id": "BILL_MOGGRIDGE",
    "name": "ビル・モグリッジ（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "GRiD Compassを設計し、後にIDEOを共同創業した。",
-   "year": 1943,
+   "desc": "GRiD Compassを設計し、後にIDEOを共同創業した。（1943年生）",
+   "year": 1982,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -2418,15 +2418,15 @@
    "epoch_en": "Designed the GRiD Compass and later co-founded IDEO.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Designed the GRiD Compass and later co-founded IDEO."
+   "desc_en": "Designed the GRiD Compass and later co-founded IDEO. (born 1943)"
   },
   {
    "id": "JAMES_DYSON",
    "name": "ジェームズ・ダイソン（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "サイクロン集じんを家庭用掃除機に展開した工業デザイナー。",
-   "year": 1947,
+   "desc": "サイクロン集じんを家庭用掃除機に展開した工業デザイナー。（1947年生）",
+   "year": 1986,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -2438,15 +2438,15 @@
    "epoch_en": "Industrial designer who adapted cyclonic separation to domestic vacuuming.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Industrial designer who adapted cyclonic separation to domestic vacuuming."
+   "desc_en": "Industrial designer who adapted cyclonic separation to domestic vacuuming. (born 1947)"
   },
   {
    "id": "MICHAEL_GRAVES",
    "name": "マイケル・グレイヴス（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "建築に加え、Alessiの家庭用品のデザインも手がけた。",
-   "year": 1934,
+   "desc": "建築に加え、Alessiの家庭用品のデザインも手がけた。（1934年生）",
+   "year": 1985,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -2458,15 +2458,15 @@
    "epoch_en": "Designed household products for Alessi as well as buildings.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Designed household products for Alessi as well as buildings."
+   "desc_en": "Designed household products for Alessi as well as buildings. (born 1934)"
   },
   {
    "id": "HAJIME_SORAYAMA",
    "name": "空山基（人物）",
    "field": "プロダクト",
    "group": "プロダクト",
-   "desc": "初代AIBOの外観のデザインに関わった。",
-   "year": 1947,
+   "desc": "初代AIBOの外観のデザインに関わった。（1947年生）",
+   "year": 1999,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -2478,7 +2478,7 @@
    "epoch_en": "Contributed to the appearance of the original AIBO.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Contributed to the appearance of the original AIBO."
+   "desc_en": "Contributed to the appearance of the original AIBO. (born 1947)"
   },
   {
    "id": "APPLE_IMAC_G3_1998",
@@ -3065,9 +3065,9 @@
    "name": "福原信三（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "資生堂の初代社長。意匠部を自ら発足させて作り手を招き、商品名・容器・包装まで一貫した宣伝美を求めた実業家・写真家（1883–1948）。",
-   "year": 1883,
-   "yearConf": "確定",
+   "desc": "資生堂の初代社長。意匠部を自ら発足させて作り手を招き、商品名・容器・包装まで一貫した宣伝美を求めた実業家・写真家（1883–1948）。（1883年生）",
+   "year": 1916,
+   "yearConf": "推定",
    "source": null,
    "step": 1,
    "wiki": "福原信三",
@@ -3078,15 +3078,15 @@
    "epoch_en": "'Let the product speak for everything' was his motto. He also drew the first version of the camellia mark.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Shiseido's first president, a businessman and photographer who set up its design department himself, invited designers and demanded one aesthetic from product names to bottles and packaging (1883–1948)."
+   "desc_en": "Shiseido's first president, a businessman and photographer who set up its design department himself, invited designers and demanded one aesthetic from product names to bottles and packaging (1883–1948). (born 1883)"
   },
   {
    "id": "AYAO_YAMANA",
    "name": "山名文夫（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "アール・デコ調の女性像で資生堂の広告を形づくり、戦後は日本宣伝美術会の初代委員長を務めたグラフィックデザイナー（1897–1980）。",
-   "year": 1897,
+   "desc": "アール・デコ調の女性像で資生堂の広告を形づくり、戦後は日本宣伝美術会の初代委員長を務めたグラフィックデザイナー（1897–1980）。（1897年生）",
+   "year": 1929,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -3098,7 +3098,7 @@
    "epoch_en": "He finished the camellia mark from Fukuhara's first version. The Kinokuniya logo and the grape mark of Shincho paperbacks are also his.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Graphic designer who shaped Shiseido's advertising with Art Deco images of women and after the war became the first chairman of the Japan Advertising Artists Club (1897–1980)."
+   "desc_en": "Graphic designer who shaped Shiseido's advertising with Art Deco images of women and after the war became the first chairman of the Japan Advertising Artists Club (1897–1980). (born 1897)"
   },
   {
    "id": "HANATSUBAKI_MAGAZINE",
@@ -3125,8 +3125,8 @@
    "name": "仲條正義（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "資生堂宣伝部を出発点に、『花椿』のアートディレクションを約40年続けたグラフィックデザイナー（1933–2021）。",
-   "year": 1933,
+   "desc": "資生堂宣伝部を出発点に、『花椿』のアートディレクションを約40年続けたグラフィックデザイナー（1933–2021）。（1933年生）",
+   "year": 1956,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -3138,7 +3138,7 @@
    "epoch_en": "He also designed the logos of Matsuya Ginza and the Museum of Contemporary Art Tokyo, and received the Mainichi Design Award and the Tokyo ADC members' top prize.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Graphic designer who started in Shiseido's advertising department and art-directed Hanatsubaki for about forty years (1933–2021)."
+   "desc_en": "Graphic designer who started in Shiseido's advertising department and art-directed Hanatsubaki for about forty years (1933–2021). (born 1933)"
   },
   {
    "id": "HANATSUBAKI_ART_DIRECTION",
@@ -3165,9 +3165,9 @@
    "name": "石岡瑛子（人物）",
    "field": "グラフィック",
    "group": "グラフィック",
-   "desc": "資生堂宣伝部で広告を手がけたのち独立し、パルコの広告などで知られたアートディレクター（1938–2012）。",
-   "year": 1938,
-   "yearConf": "確定",
+   "desc": "資生堂宣伝部で広告を手がけたのち独立し、パルコの広告などで知られたアートディレクター（1938–2012）。（1938年生）",
+   "year": 1961,
+   "yearConf": "推定",
    "source": null,
    "step": 1,
    "wiki": "石岡瑛子",
@@ -3178,7 +3178,7 @@
    "epoch_en": "She later moved to New York and won an Academy Award for the costumes of Bram Stoker's Dracula.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Art director who made advertising in Shiseido's advertising department, then went independent and became known for her Parco campaigns (1938–2012)."
+   "desc_en": "Art director who made advertising in Shiseido's advertising department, then went independent and became known for her Parco campaigns (1938–2012). (born 1938)"
   },
   {
    "id": "SHISEIDO_SUMMER_1966_POSTER",
@@ -3325,8 +3325,8 @@
    "name": "ガエターノ・ペッシェ（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "イタリアの建築家・デザイナー。発泡ポリウレタンなどの実験的素材で、身体的・象徴的な家具作品を制作した。",
-   "year": 1939,
+   "desc": "イタリアの建築家・デザイナー。発泡ポリウレタンなどの実験的素材で、身体的・象徴的な家具作品を制作した。（1939年生）",
+   "year": 1969,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -3338,7 +3338,7 @@
    "epoch_en": "A leading figure of late-1960s Italian Radical Design.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Italian architect and designer known for expressive, sculptural furniture made with experimental materials such as polyurethane foam."
+   "desc_en": "Italian architect and designer known for expressive, sculptural furniture made with experimental materials such as polyurethane foam. (born 1939)"
   },
   {
    "id": "UP5_UP6_CHAIR",
@@ -3385,8 +3385,8 @@
    "name": "ロナン・ブルレック（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "フランスのデザイナー。弟エルワンとともに、自然形態やモジュール発想を活かした2000年代以降の家具・プロダクトを手がける。",
-   "year": 1971,
+   "desc": "フランスのデザイナー。弟エルワンとともに、自然形態やモジュール発想を活かした2000年代以降の家具・プロダクトを手がける。（1971年生）",
+   "year": 2008,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -3398,15 +3398,15 @@
    "epoch_en": "Led experimental European mass-produced furniture from the 2000s onward.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "French designer who, with his brother Erwan, shapes contemporary furniture and modular systems inspired by nature and clarity."
+   "desc_en": "French designer who, with his brother Erwan, shapes contemporary furniture and modular systems inspired by nature and clarity. (born 1971)"
   },
   {
    "id": "ERWAN_BOUROULLEC",
    "name": "エルワン・ブルレック（人物）",
    "field": "家具",
    "group": "家具",
-   "desc": "フランスのデザイナー。兄ロナンとともにヴィトラ社やマジス社等でモジュール家具・椅子を多数発表。",
-   "year": 1976,
+   "desc": "フランスのデザイナー。兄ロナンとともにヴィトラ社やマジス社等でモジュール家具・椅子を多数発表。（1976年生）",
+   "year": 2008,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -3418,7 +3418,7 @@
    "epoch_en": "Reframed the boundary between furniture and interior architecture in the 2000s.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "French designer collaborating with his brother Ronan on modular furniture and chairs for Vitra, Magis, and others."
+   "desc_en": "French designer collaborating with his brother Ronan on modular furniture and chairs for Vitra, Magis, and others. (born 1976)"
   },
   {
    "id": "VEGETAL_CHAIR",
@@ -3445,9 +3445,9 @@
    "name": "川久保玲（人物）",
    "field": "ファッション",
    "group": "ファッション",
-   "desc": "コム デ ギャルソンの創設者。1981年のパリ初発表では、ゆとりと左右非対称の裁ち方で身体と服の間に余白をつくった。",
-   "year": 1942,
-   "yearConf": "確定",
+   "desc": "コム デ ギャルソンの創設者。1981年のパリ初発表では、ゆとりと左右非対称の裁ち方で身体と服の間に余白をつくった。（1942年生）",
+   "year": 1981,
+   "yearConf": "推定",
    "source": null,
    "step": 1,
    "wiki": "川久保玲",
@@ -3458,16 +3458,16 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "The founder of Comme des Garçons introduced oversized, asymmetrically cut clothes at her Paris debut in 1981, leaving space between fabric and body."
+   "desc_en": "The founder of Comme des Garçons introduced oversized, asymmetrically cut clothes at her Paris debut in 1981, leaving space between fabric and body. (born 1942)"
   },
   {
    "id": "YOHJI_YAMAMOTO",
    "name": "山本耀司（人物）",
    "field": "ファッション",
    "group": "ファッション",
-   "desc": "1981年にパリで発表。平面的な裁ちと重ねによる服から、木材を関節のようにつないだドレスまで、素材の組み方で身体の輪郭を変えた。",
-   "year": 1943,
-   "yearConf": "確定",
+   "desc": "1981年にパリで発表。平面的な裁ちと重ねによる服から、木材を関節のようにつないだドレスまで、素材の組み方で身体の輪郭を変えた。（1943年生）",
+   "year": 1981,
+   "yearConf": "推定",
    "source": null,
    "step": 1,
    "wiki": "山本耀司",
@@ -3478,15 +3478,15 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Yamamoto showed in Paris in 1981. His designs range from layered flat-cut garments to a dress built with hinged wooden panels."
+   "desc_en": "Yamamoto showed in Paris in 1981. His designs range from layered flat-cut garments to a dress built with hinged wooden panels. (born 1943)"
   },
   {
    "id": "MARTIN_MARGIELA",
    "name": "マルタン・マルジェラ（人物）",
    "field": "ファッション",
    "group": "ファッション",
-   "desc": "ベルギー出身のデザイナー。洋裁用の人台や型紙など、通常は完成品の裏に隠れる仕立ての道具と手順を服の表に出した。",
-   "year": 1957,
+   "desc": "ベルギー出身のデザイナー。洋裁用の人台や型紙など、通常は完成品の裏に隠れる仕立ての道具と手順を服の表に出した。（1957年生）",
+   "year": 1996,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -3498,7 +3498,7 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "The Belgian designer brought dress forms, paper patterns, and other usually hidden stages of tailoring into the finished garment."
+   "desc_en": "The Belgian designer brought dress forms, paper patterns, and other usually hidden stages of tailoring into the finished garment. (born 1957)"
   },
   {
    "id": "FASHION_DECONSTRUCTION",
@@ -3645,8 +3645,8 @@
    "name": "三宅一生（人物）",
    "field": "ファッション",
    "group": "ファッション",
-   "desc": "一枚の布という発想を出発点に、プリーツ加工や無縫製ニットなど衣服の素材と構造の革新を主導した日本のデザイナー。",
-   "year": 1938,
+   "desc": "一枚の布という発想を出発点に、プリーツ加工や無縫製ニットなど衣服の素材と構造の革新を主導した日本のデザイナー。（1938年生）",
+   "year": 1978,
    "yearConf": "確定",
    "source": null,
    "step": 4,
@@ -3658,7 +3658,7 @@
    "epoch_en": "Miyake rebuilt clothing from material and structure: starting from a single piece of cloth, he introduced garment pleating and A-POC, making innovation in fashion a matter of inventing processes and materials rather than shapes and ornament.",
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Japanese designer who led innovations in the materials and structure of clothing, including garment pleating and seamless knitting, starting from the idea of a single piece of cloth."
+   "desc_en": "Japanese designer who led innovations in the materials and structure of clothing, including garment pleating and seamless knitting, starting from the idea of a single piece of cloth. (born 1938)"
   },
   {
    "id": "PLEATS_FABRIC_TECH",
@@ -3745,8 +3745,8 @@
    "name": "皆川明（人物）",
    "field": "ファッション",
    "group": "ファッション",
-   "desc": "日本の染織産地と協業し、経年変化を見込んだオリジナルテキスタイルの開発を軸に活動するデザイナー。",
-   "year": 1967,
+   "desc": "日本の染織産地と協業し、経年変化を見込んだオリジナルテキスタイルの開発を軸に活動するデザイナー。（1967年生）",
+   "year": 1995,
    "yearConf": "確定",
    "source": null,
    "step": 4,
@@ -3758,7 +3758,7 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Designer centred on developing original textiles with Japanese weaving and dyeing regions, designed to age well over years of wear."
+   "desc_en": "Designer centred on developing original textiles with Japanese weaving and dyeing regions, designed to age well over years of wear. (born 1967)"
   },
   {
    "id": "MINA_PERHONEN",
@@ -3785,8 +3785,8 @@
    "name": "須藤玲子（人物）",
    "field": "ファッション",
    "group": "ファッション",
-   "desc": "金属・紙・和紙・溶融基布など異素材と伝統技術を掛け合わせ、建築空間にも使われる革新的な布を生み出したテキスタイルデザイナー。",
-   "year": 1953,
+   "desc": "金属・紙・和紙・溶融基布など異素材と伝統技術を掛け合わせ、建築空間にも使われる革新的な布を生み出したテキスタイルデザイナー。（1953年生）",
+   "year": 1984,
    "yearConf": "確定",
    "source": null,
    "step": 4,
@@ -3798,7 +3798,7 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "Textile designer who combined unconventional materials such as metal, paper and washi with traditional techniques to create innovative fabrics also used in architectural spaces."
+   "desc_en": "Textile designer who combined unconventional materials such as metal, paper and washi with traditional techniques to create innovative fabrics also used in architectural spaces. (born 1953)"
   },
   {
    "id": "NUNO_TEXTILE_TECH",
@@ -3825,8 +3825,8 @@
    "name": "ガブリエル・シャネル（人物）",
    "field": "ファッション",
    "group": "ファッション",
-   "desc": "男性の下着やスポーツ着に使われていた安価なジャージー素材を、コルセットのいらない婦人の外衣に転用したフランスのデザイナー（1883–1971）。",
-   "year": 1883,
+   "desc": "男性の下着やスポーツ着に使われていた安価なジャージー素材を、コルセットのいらない婦人の外衣に転用したフランスのデザイナー（1883–1971）。（1883年生）",
+   "year": 1916,
    "yearConf": "確定",
    "source": null,
    "step": 1,
@@ -3838,7 +3838,7 @@
    "epoch_en": null,
    "nobel": null,
    "nobel_en": null,
-   "desc_en": "French designer who turned jersey, a cheap knit used for men's underwear and sportswear, into corset-free outerwear for women (1883–1971)."
+   "desc_en": "French designer who turned jersey, a cheap knit used for men's underwear and sportswear, into corset-free outerwear for women (1883–1971). (born 1883)"
   },
   {
    "id": "CHANEL_JERSEY_MARINIERE",
