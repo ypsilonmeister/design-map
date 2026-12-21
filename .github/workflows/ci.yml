@@ -53,7 +53,7 @@ jobs:
               for end in ('s', 't'):
                   if e[end] not in idset:
                       errors.append(f"edge endpoint not found: {e[end]}")
-          groups = {'家具', 'プロダクト', 'グラフィック'}
+          groups = {'家具', 'プロダクト', 'グラフィック', 'ファッション'}
           for n in nodes:
               if n['group'] not in groups:
                   errors.append(f"unknown group: {n['id']} -> {n['group']}")
