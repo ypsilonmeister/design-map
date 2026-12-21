@@ -1,1 +1,1 @@
-{"default_group":"家具","field_en":{"グラフィック":"Graphic","プロダクト":"Product","家具":"Furniture"},"field_to_group":{"グラフィック":"グラフィック","プロダクト":"プロダクト","家具":"家具"},"step_mode":"rank"}
+{"default_group": "家具", "field_en": {"グラフィック": "Graphic", "プロダクト": "Product", "家具": "Furniture", "ファッション": "Fashion"}, "field_to_group": {"グラフィック": "グラフィック", "プロダクト": "プロダクト", "家具": "家具", "ファッション": "ファッション"}, "step_mode": "rank"}
