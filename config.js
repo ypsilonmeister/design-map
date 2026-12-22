@@ -20,6 +20,34 @@ export const CROSS_MAP_LINKS = {
 export const CROSS_MAP_NAMES = {
   'art-architecture-map': { ja: '様式と人の関連地図', en: 'Map of Styles and People' },
 };
+// ノード種別ごとの形状（map-engine Issue #27）。種別は原則として名前の接尾辞
+// （（人物）／（作品）／（技法）／（様式）／（ブランド））で表す。接尾辞の無い
+// ノードは下の ID 対応表と既定（作品）で振り分ける:
+//   接尾辞なしの書体・書物・ポスター等は作品、日本デザインセンター／
+//   21_21 DESIGN SIGHT／日本宣伝美術会は組織としてブランド、
+//   スイス・スタイルは様式。
+export const TYPE_SHAPES = {
+  '人物': { shape: 'sphere', ja: '人物', en: 'Person' },
+  '作品': { shape: 'plate', ja: '作品', en: 'Work' },
+  '技法': { shape: 'octahedron', ja: '技法', en: 'Technique' },
+  '様式': { shape: 'ring', ja: '様式', en: 'Style' },
+  'ブランド': { shape: 'ring', ja: 'ブランド・組織', en: 'Brand / Organization' },
+};
+
+const NODE_TYPE_BY_ID = {
+  'SWISS_STYLE': '様式',
+  'NIPPON_DESIGN_CENTER': 'ブランド',
+  'DESIGN_SIGHT_2121': 'ブランド',
+  'JAAC': 'ブランド',
+};
+
+export const NODE_TYPE_OF = (node) => {
+  if (Object.hasOwn(NODE_TYPE_BY_ID, node.id)) return NODE_TYPE_BY_ID[node.id];
+  const m = /（(人物|作品|技法|様式|ブランド)）$/.exec(node.name || '');
+  if (m) return m[1];
+  return '作品';
+};
+
 export const EDGE_DEFAULT = '系譜';
 export const EDGE_DIMMED = '帰属';
 
