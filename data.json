@@ -4136,6 +4136,48 @@
    "nobel": null,
    "nobel_en": null,
    "desc_en": "A set of athletes' garments made with a sportswear maker's development team: racing suits whose surface texture controls turbulent airflow, ceremony coats in a material coloured by light rather than dye, and cocoon-shaped concentration coats."
+  },
+  {
+   "id": "ROBIN_WILLIAMS",
+   "name": "ロビン・ウィリアムズ（人物）",
+   "field": "グラフィック",
+   "group": "グラフィック",
+   "desc": "カリフォルニアのデザイン教育者。タイポグラフィとレイアウトを、専門家でない読者に教え続けた。（1953年生）",
+   "year": 1994,
+   "yearConf": "確定",
+   "source": null,
+   "step": 1,
+   "wiki": null,
+   "wiki_en": "Robin Williams (writer)",
+   "link": null,
+   "field_en": "Graphic",
+   "name_en": "Robin Williams",
+   "epoch": "サンタローザの短大で教えながら書き、デザインの原則を職場の資料作りの言葉に変えた。",
+   "epoch_en": "Teaching at a Santa Rosa college while she wrote, she turned design principles into the language of everyday documents.",
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "California design educator who taught typography and layout to a generation of non-designers. (born 1953)"
+  },
+  {
+   "id": "NON_DESIGNERS_DESIGN_BOOK",
+   "name": "『ノンデザイナーズ・デザインブック』",
+   "field": "グラフィック",
+   "group": "グラフィック",
+   "desc": "ロビン・ウィリアムズが非専門家に向けて書いたレイアウトの入門書。近接・整列・反復・対比の4原則を掲げた。",
+   "year": 1994,
+   "yearConf": "確定",
+   "source": null,
+   "step": 1,
+   "wiki": null,
+   "wiki_en": "The Non-Designer's Design Book",
+   "link": null,
+   "field_en": "Graphic",
+   "name_en": "The Non-Designer's Design Book",
+   "epoch": "原書は1994年、日本語版は1998年。版を重ねて読み継がれ、原則を専門家の外へ届けた。",
+   "epoch_en": "First published in 1994, with a Japanese edition in 1998; reprinted for decades, it carried the principles beyond the profession.",
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Introductory layout book for non-designers by Robin Williams, built on four principles: proximity, alignment, repetition and contrast."
   }
  ],
  "edges": [
@@ -6756,6 +6798,28 @@
    "year": 2002,
    "yearConf": "確定",
    "step": 1
+  },
+  {
+   "s": "ROBIN_WILLIAMS",
+   "t": "NON_DESIGNERS_DESIGN_BOOK",
+   "type": "制作",
+   "basis": "ウィリアムズが著した入門書。原書初版は1994年",
+   "basis_en": "Williams authored the book; the first edition appeared in 1994.",
+   "source": null,
+   "year": 1994,
+   "yearConf": "確定",
+   "step": 1
+  },
+  {
+   "s": "NON_DESIGNERS_DESIGN_BOOK",
+   "t": "SWISS_STYLE",
+   "type": "帰属",
+   "basis": "近接・整列・反復・対比の4原則は、グリッドと左揃えを軸とするスイス・スタイルの組版の原則を、非専門家向けに再編集したもの",
+   "basis_en": "Its four principles recast the grid-and-flush-left typographic discipline of the Swiss Style for non-designers.",
+   "source": null,
+   "year": 1994,
+   "yearConf": "推定",
+   "step": 3
   }
  ],
  "palette": {
